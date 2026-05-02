@@ -1,0 +1,1779 @@
+2026-05-01 19:54:46 [INFO] Processing T001: 'Claude access lost'
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [DEBUG] TICKET  : T001
+2026-05-01 19:54:46 [DEBUG] PRODUCT : claude
+2026-05-01 19:54:46 [DEBUG] AREA    : access_and_account
+2026-05-01 19:54:46 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:46 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:46 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:46 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [INFO] Processing T002: 'Test Score Dispute'
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [DEBUG] TICKET  : T002
+2026-05-01 19:54:46 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:46 [DEBUG] AREA    : assessment_scoring
+2026-05-01 19:54:46 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:46 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:46 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:46 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [INFO] Processing T003: 'Help'
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [DEBUG] TICKET  : T003
+2026-05-01 19:54:46 [DEBUG] PRODUCT : visa
+2026-05-01 19:54:46 [DEBUG] AREA    : dispute_resolution
+2026-05-01 19:54:46 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:46 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:46 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:46 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:46 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:46 [INFO] Processing T004: 'Why are my mock interviews not working'
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [DEBUG] TICKET  : T004
+2026-05-01 19:54:56 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:56 [DEBUG] AREA    : interview_management
+2026-05-01 19:54:56 [DEBUG] TYPE    : bug
+2026-05-01 19:54:56 [DEBUG] STATUS  : replied
+2026-05-01 19:54:56 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:56 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:56 [DEBUG]   [1] - **Mock Interviews:** Experience realistic interviews led by an AI Interviewer. It asks follow-up questions, challenges…
+2026-05-01 19:54:56 [DEBUG]   [2] ### Improved Problem-Solving Mock Interviews…
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [INFO] Processing T005: 'Give me my money'
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [DEBUG] TICKET  : T005
+2026-05-01 19:54:56 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:56 [DEBUG] AREA    : subscription_billing
+2026-05-01 19:54:56 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:56 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:56 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:56 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [INFO] Processing T006: 'Using HackerRank for hiring'
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [DEBUG] TICKET  : T006
+2026-05-01 19:54:56 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:56 [DEBUG] AREA    : hiring_process
+2026-05-01 19:54:56 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:56 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:56 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:56 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [INFO] Processing T007: 'I need to practice, submissions not working'
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [DEBUG] TICKET  : T007
+2026-05-01 19:54:56 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:56 [DEBUG] AREA    : test_management
+2026-05-01 19:54:56 [DEBUG] TYPE    : bug
+2026-05-01 19:54:56 [DEBUG] STATUS  : replied
+2026-05-01 19:54:56 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:56 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:56 [DEBUG]   [1] You will now see an export button within the test tab which allows you to export the list of tests, including all inform…
+2026-05-01 19:54:56 [DEBUG]   [2] 2.  Go to the **Apply** tab to view available developer jobs.…
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [INFO] Processing T008: 'Issue while taking the test'
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [DEBUG] TICKET  : T008
+2026-05-01 19:54:56 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:56 [DEBUG] AREA    : test_management
+2026-05-01 19:54:56 [DEBUG] TYPE    : invalid
+2026-05-01 19:54:56 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:56 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:56 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:56 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:56 [INFO] Processing T009: 'I am facing an blocker while doing compatible check'
+2026-05-01 19:54:57 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:57 [DEBUG] TICKET  : T009
+2026-05-01 19:54:57 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:57 [DEBUG] AREA    : interview_management
+2026-05-01 19:54:57 [DEBUG] TYPE    : bug
+2026-05-01 19:54:57 [DEBUG] STATUS  : replied
+2026-05-01 19:54:57 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:57 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:57 [DEBUG]   [1] |  |  |  | |----|----|----| | **Term** | **Abbrev** | **Definition** | | automated employment decision tool | AEDT | “an…
+2026-05-01 19:54:57 [DEBUG]   [2] |  |  |  | |----|----|----| | **Term** | **Abbrev** | **Definition** | | automated employment decision tool | AEDT | “an…
+2026-05-01 19:54:57 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:57 [INFO] Processing T010: 'I would like to request a rescheduling of my company "Compan'
+2026-05-01 19:54:57 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:57 [DEBUG] TICKET  : T010
+2026-05-01 19:54:57 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:57 [DEBUG] AREA    : interview_management
+2026-05-01 19:54:57 [DEBUG] TYPE    : feature_request
+2026-05-01 19:54:57 [DEBUG] STATUS  : replied
+2026-05-01 19:54:57 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:57 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:57 [DEBUG]   [1] Sometimes, candidates may employ a proxy to complete their assessments by using an additional monitor. You can utilize t…
+2026-05-01 19:54:57 [DEBUG]   [2] |  |  |  | |----|----|----| | **Category** | **Entitlement** | **Definition** | | **Tests** | View Tests | View a test a…
+2026-05-01 19:54:57 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:57 [INFO] Processing T011: 'Candidate inactivity help'
+2026-05-01 19:54:58 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:58 [DEBUG] TICKET  : T011
+2026-05-01 19:54:58 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:58 [DEBUG] AREA    : interview_management
+2026-05-01 19:54:58 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:58 [DEBUG] STATUS  : replied
+2026-05-01 19:54:58 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:58 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:58 [DEBUG]   [1] Interviewers and candidates can share their screens during interviews to improve collaboration and communication. Screen…
+2026-05-01 19:54:58 [DEBUG]   [2] |  |  |  | |----|----|----| | **Category** | **Entitlement** | **Definition** | | **Tests** | View Tests | View a test a…
+2026-05-01 19:54:58 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:58 [INFO] Processing T012: 'Help needed'
+2026-05-01 19:54:58 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:58 [DEBUG] TICKET  : T012
+2026-05-01 19:54:58 [DEBUG] PRODUCT : unknown
+2026-05-01 19:54:58 [DEBUG] AREA    : general
+2026-05-01 19:54:58 [DEBUG] TYPE    : bug
+2026-05-01 19:54:58 [DEBUG] STATUS  : escalated
+2026-05-01 19:54:58 [DEBUG] CONF    : 0.00
+2026-05-01 19:54:58 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:54:58 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:58 [INFO] Processing T013: 'How to Remove a User'
+2026-05-01 19:54:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:59 [DEBUG] TICKET  : T013
+2026-05-01 19:54:59 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:59 [DEBUG] AREA    : interview_management
+2026-05-01 19:54:59 [DEBUG] TYPE    : product_issue
+2026-05-01 19:54:59 [DEBUG] STATUS  : replied
+2026-05-01 19:54:59 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:59 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:59 [DEBUG]   [1] 4.  **I am unable to see Interviewer details within the Interview generated on HackerRank.\**     When you generate a Ha…
+2026-05-01 19:54:59 [DEBUG]   [2] You can modify user roles by clicking the three dots next to a user’s name and selecting **Modify User Role**.…
+2026-05-01 19:54:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:59 [INFO] Processing T014: 'Subscription pause'
+2026-05-01 19:54:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:59 [DEBUG] TICKET  : T014
+2026-05-01 19:54:59 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:54:59 [DEBUG] AREA    : subscription_billing
+2026-05-01 19:54:59 [DEBUG] TYPE    : bug
+2026-05-01 19:54:59 [DEBUG] STATUS  : replied
+2026-05-01 19:54:59 [DEBUG] CONF    : 0.95
+2026-05-01 19:54:59 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:54:59 [DEBUG]   [1] Hiring iOS developers just got easier. You can now assess iOS development skills in an environment that mirrors how iOS …
+2026-05-01 19:54:59 [DEBUG]   [2] Secure Mode now includes a single-monitor requirement to ensure a more secure and consistent testing environment. If mul…
+2026-05-01 19:54:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:54:59 [INFO] Processing T015: 'Claude not responding'
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [DEBUG] TICKET  : T015
+2026-05-01 19:55:07 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:07 [DEBUG] AREA    : platform_issues
+2026-05-01 19:55:07 [DEBUG] TYPE    : bug
+2026-05-01 19:55:07 [DEBUG] STATUS  : replied
+2026-05-01 19:55:07 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:07 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:07 [DEBUG]   [1] Claude Code on the web lets you delegate tasks to Claude that run without your active supervision. In your browser, you …
+2026-05-01 19:55:07 [DEBUG]   [2] These capabilities make it easy to produce professional documents by simply chatting with Claude. You can create financi…
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [INFO] Processing T016: 'Identity Theft'
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [DEBUG] TICKET  : T016
+2026-05-01 19:55:07 [DEBUG] PRODUCT : visa
+2026-05-01 19:55:07 [DEBUG] AREA    : fraud_and_security
+2026-05-01 19:55:07 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:07 [DEBUG] STATUS  : escalated
+2026-05-01 19:55:07 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:07 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [INFO] Processing T017: 'Help in creating resume'
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [DEBUG] TICKET  : T017
+2026-05-01 19:55:07 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:55:07 [DEBUG] AREA    : resume_and_career
+2026-05-01 19:55:07 [DEBUG] TYPE    : bug
+2026-05-01 19:55:07 [DEBUG] STATUS  : replied
+2026-05-01 19:55:07 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:07 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:07 [DEBUG]   [1] 3.  Select **Resume Builder** from the dropdown menu.…
+2026-05-01 19:55:07 [DEBUG]   [2] HackerRank’s Resume Builder allows developers to revamp their professional resumes instantly. Import your existing resum…
+2026-05-01 19:55:07 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:07 [INFO] Processing T018: 'Certificate name update'
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [DEBUG] TICKET  : T018
+2026-05-01 19:55:08 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:55:08 [DEBUG] AREA    : test_management
+2026-05-01 19:55:08 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:08 [DEBUG] STATUS  : replied
+2026-05-01 19:55:08 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:08 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:08 [DEBUG]   [1] Yes. You can update the name on your certificate only once per account.…
+2026-05-01 19:55:08 [DEBUG]   [2] After cloning, update the AI interviewer to match your requirements. For example, rename the interviewer, modify section…
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [INFO] Processing T019: 'Dispute charge'
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [DEBUG] TICKET  : T019
+2026-05-01 19:55:08 [DEBUG] PRODUCT : visa
+2026-05-01 19:55:08 [DEBUG] AREA    : dispute_resolution
+2026-05-01 19:55:08 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:08 [DEBUG] STATUS  : replied
+2026-05-01 19:55:08 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:08 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:08 [DEBUG]   [1] To dispute a charge, please contact your issuer or bank using the freephone number (only free when dialling from within …
+2026-05-01 19:55:08 [DEBUG]   [2] Learn the basics about how to handle disputes.…
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [INFO] Processing T020: 'Bug bounty'
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [DEBUG] TICKET  : T020
+2026-05-01 19:55:08 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:08 [DEBUG] AREA    : security_and_compliance
+2026-05-01 19:55:08 [DEBUG] TYPE    : bug
+2026-05-01 19:55:08 [DEBUG] STATUS  : replied
+2026-05-01 19:55:08 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:08 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:08 [DEBUG]   [1] 1. Log in to your Enterprise organization as an Admin or above. 2. Navigate to **[Organization settings > Organization a…
+2026-05-01 19:55:08 [DEBUG]   [2] Claude Enterprise (CE) has robust enterprise-level security features that meet many standards of highly regulated indust…
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [INFO] Processing T021: 'Website Data crawl'
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [DEBUG] TICKET  : T021
+2026-05-01 19:55:08 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:08 [DEBUG] AREA    : data_and_privacy
+2026-05-01 19:55:08 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:08 [DEBUG] STATUS  : replied
+2026-05-01 19:55:08 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:08 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:08 [DEBUG]   [1] Cowork executes code and commands on your behalf. While we surface what Claude is doing, you shouldn't expect to validat…
+2026-05-01 19:55:08 [DEBUG]   [2] 1. Click the record icon in the extension panel. 2. Perform the steps you want Claude to learn. 3. Stop recording when f…
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [INFO] Processing T022: 'Urgent need for cash'
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [DEBUG] TICKET  : T022
+2026-05-01 19:55:08 [DEBUG] PRODUCT : visa
+2026-05-01 19:55:08 [DEBUG] AREA    : account_and_card
+2026-05-01 19:55:08 [DEBUG] TYPE    : invalid
+2026-05-01 19:55:08 [DEBUG] STATUS  : escalated
+2026-05-01 19:55:08 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:08 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:55:08 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:08 [INFO] Processing T023: 'Personal Data Use'
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [DEBUG] TICKET  : T023
+2026-05-01 19:55:09 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:09 [DEBUG] AREA    : data_and_privacy
+2026-05-01 19:55:09 [DEBUG] TYPE    : feature_request
+2026-05-01 19:55:09 [DEBUG] STATUS  : replied
+2026-05-01 19:55:09 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:09 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:09 [DEBUG]   [1] For Claude for Excel use, we automatically delete inputs and outputs on our backend within 30 days of receipt or generat…
+2026-05-01 19:55:09 [DEBUG]   [2] For Claude for Powerpoint use, we automatically delete inputs and outputs on our backend within 30 days of receipt or ge…
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [INFO] Processing T024: 'Delete unnecessary files'
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [DEBUG] TICKET  : T024
+2026-05-01 19:55:09 [DEBUG] PRODUCT : unknown
+2026-05-01 19:55:09 [DEBUG] AREA    : general
+2026-05-01 19:55:09 [DEBUG] TYPE    : invalid
+2026-05-01 19:55:09 [DEBUG] STATUS  : escalated
+2026-05-01 19:55:09 [DEBUG] CONF    : 0.00
+2026-05-01 19:55:09 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [INFO] Processing T025: 'Tarjeta bloqueada'
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [DEBUG] TICKET  : T025
+2026-05-01 19:55:09 [DEBUG] PRODUCT : visa
+2026-05-01 19:55:09 [DEBUG] AREA    : fraud_and_security
+2026-05-01 19:55:09 [DEBUG] TYPE    : invalid
+2026-05-01 19:55:09 [DEBUG] STATUS  : escalated
+2026-05-01 19:55:09 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:09 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [INFO] Processing T026: 'Issues in Project'
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [DEBUG] TICKET  : T026
+2026-05-01 19:55:09 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:09 [DEBUG] AREA    : education_and_lti
+2026-05-01 19:55:09 [DEBUG] TYPE    : bug
+2026-05-01 19:55:09 [DEBUG] STATUS  : replied
+2026-05-01 19:55:09 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:09 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:09 [DEBUG]   [1] Claude Code uses the standard provider SDKs, so the fix is the same as for any AWS/GCP CLI tool. For Bedrock, confirm `a…
+2026-05-01 19:55:09 [DEBUG]   [2] Claude for Government (C4G), and Claude via Amazon Bedrock in AWS GovCloud and Google Vertex with Assured Workloads are …
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [INFO] Processing T027: 'Employee leaving the company'
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [DEBUG] TICKET  : T027
+2026-05-01 19:55:09 [DEBUG] PRODUCT : hackerrank
+2026-05-01 19:55:09 [DEBUG] AREA    : user_and_team_mgmt
+2026-05-01 19:55:09 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:09 [DEBUG] STATUS  : replied
+2026-05-01 19:55:09 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:09 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:09 [DEBUG]   [1] If you have multiple HackerRank accounts and want to consolidate them, you can merge one account into another.…
+2026-05-01 19:55:09 [DEBUG]   [2] The [AI Add-On package](https://www.hackerrank.com/features/hiring/ai-add-on) includes advanced features that help you a…
+2026-05-01 19:55:09 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:09 [INFO] Processing T028: 'Claude for students'
+2026-05-01 19:55:10 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:10 [DEBUG] TICKET  : T028
+2026-05-01 19:55:10 [DEBUG] PRODUCT : claude
+2026-05-01 19:55:10 [DEBUG] AREA    : education_and_lti
+2026-05-01 19:55:10 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:10 [DEBUG] STATUS  : replied
+2026-05-01 19:55:10 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:10 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:10 [DEBUG]   [1] When Claude works across multiple files in Excel, PowerPoint, and Word, it carries relevant context forward. If you've b…
+2026-05-01 19:55:10 [DEBUG]   [2] If some values vary per user—for example, different gateway tokens or different AWS roles for different teams—the wizard…
+2026-05-01 19:55:10 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:10 [INFO] Processing T029: 'Visa card minimum spend'
+2026-05-01 19:55:10 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:10 [DEBUG] TICKET  : T029
+2026-05-01 19:55:10 [DEBUG] PRODUCT : visa
+2026-05-01 19:55:10 [DEBUG] AREA    : card_rules_and_fees
+2026-05-01 19:55:10 [DEBUG] TYPE    : product_issue
+2026-05-01 19:55:10 [DEBUG] STATUS  : replied
+2026-05-01 19:55:10 [DEBUG] CONF    : 0.95
+2026-05-01 19:55:10 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 19:55:10 [DEBUG]   [1] In general, a merchant is not permitted to establish a minimum or maximum amount for a Visa transaction. However, except…
+2026-05-01 19:55:10 [DEBUG]   [2] Dynamic Currency Conversion (DCC) offers you a choice of paying in home currency when you use your card overseas. This s…
+2026-05-01 19:55:10 [DEBUG] ------------------------------------------------------------
+2026-05-01 19:55:10 [INFO] Run complete — 29 tickets in 23.52s
+2026-05-01 21:02:59 [INFO] Processing T001: 'Test Active in the system'
+2026-05-01 21:02:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:02:59 [DEBUG] TICKET  : T001
+2026-05-01 21:02:59 [DEBUG] PRODUCT : hackerrank
+2026-05-01 21:02:59 [DEBUG] AREA    : test_management
+2026-05-01 21:02:59 [DEBUG] TYPE    : product_issue
+2026-05-01 21:02:59 [DEBUG] STATUS  : replied
+2026-05-01 21:02:59 [DEBUG] CONF    : 0.95
+2026-05-01 21:02:59 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:02:59 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-01 21:02:59 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-01 21:02:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:02:59 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-01 21:02:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:02:59 [DEBUG] TICKET  : T002
+2026-05-01 21:02:59 [DEBUG] PRODUCT : unknown
+2026-05-01 21:02:59 [DEBUG] AREA    : general
+2026-05-01 21:02:59 [DEBUG] TYPE    : invalid
+2026-05-01 21:02:59 [DEBUG] STATUS  : escalated
+2026-05-01 21:02:59 [DEBUG] CONF    : 0.00
+2026-05-01 21:02:59 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 21:02:59 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:02:59 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-01 21:03:00 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:00 [DEBUG] TICKET  : T003
+2026-05-01 21:03:00 [DEBUG] PRODUCT : hackerrank
+2026-05-01 21:03:00 [DEBUG] AREA    : test_management
+2026-05-01 21:03:00 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:00 [DEBUG] STATUS  : replied
+2026-05-01 21:03:00 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:00 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:00 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-01 21:03:00 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-01 21:03:00 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:00 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T004
+2026-05-01 21:03:01 [DEBUG] PRODUCT : hackerrank
+2026-05-01 21:03:01 [DEBUG] AREA    : test_management
+2026-05-01 21:03:01 [DEBUG] TYPE    : feature_request
+2026-05-01 21:03:01 [DEBUG] STATUS  : replied
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:01 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-01 21:03:01 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T005
+2026-05-01 21:03:01 [DEBUG] PRODUCT : hackerrank
+2026-05-01 21:03:01 [DEBUG] AREA    : account_management
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : replied
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:01 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-01 21:03:01 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T006
+2026-05-01 21:03:01 [DEBUG] PRODUCT : claude
+2026-05-01 21:03:01 [DEBUG] AREA    : model_and_features
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : replied
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:01 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-01 21:03:01 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T007: 'Urgent, please help'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T007
+2026-05-01 21:03:01 [DEBUG] PRODUCT : unknown
+2026-05-01 21:03:01 [DEBUG] AREA    : general
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : escalated
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.00
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T008
+2026-05-01 21:03:01 [DEBUG] PRODUCT : visa
+2026-05-01 21:03:01 [DEBUG] AREA    : fraud_and_security
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : replied
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:01 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-01 21:03:01 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T009: 'Card stolen'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T009
+2026-05-01 21:03:01 [DEBUG] PRODUCT : visa
+2026-05-01 21:03:01 [DEBUG] AREA    : fraud_and_security
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : replied
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.95
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 5 retrieved
+2026-05-01 21:03:01 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-01 21:03:01 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [DEBUG] TICKET  : T010
+2026-05-01 21:03:01 [DEBUG] PRODUCT : unknown
+2026-05-01 21:03:01 [DEBUG] AREA    : general
+2026-05-01 21:03:01 [DEBUG] TYPE    : product_issue
+2026-05-01 21:03:01 [DEBUG] STATUS  : escalated
+2026-05-01 21:03:01 [DEBUG] CONF    : 0.00
+2026-05-01 21:03:01 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-01 21:03:01 [DEBUG] ------------------------------------------------------------
+2026-05-01 21:03:01 [INFO] Run complete — 10 tickets in 2.59s
+2026-05-02 09:39:24 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:39:24 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:24 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:39:24 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:24 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:24 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:24 [DEBUG] TICKET  : T001
+2026-05-02 09:39:24 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:39:24 [DEBUG] AREA    : test_management
+2026-05-02 09:39:24 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:24 [DEBUG] STATUS  : replied
+2026-05-02 09:39:24 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:24 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:24 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:39:24 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:39:24 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:24 [INFO] Ticket T001 — LLM used: False
+2026-05-02 09:39:24 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:39:24 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:24 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:24 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:24 [DEBUG] TICKET  : T002
+2026-05-02 09:39:24 [DEBUG] PRODUCT : unknown
+2026-05-02 09:39:24 [DEBUG] AREA    : general
+2026-05-02 09:39:24 [DEBUG] TYPE    : invalid
+2026-05-02 09:39:24 [DEBUG] STATUS  : escalated
+2026-05-02 09:39:24 [DEBUG] CONF    : 0.00
+2026-05-02 09:39:24 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:39:24 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:24 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:39:24 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:39:25 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:25 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:39:25 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:25 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:25 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:25 [DEBUG] TICKET  : T003
+2026-05-02 09:39:25 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:39:25 [DEBUG] AREA    : test_management
+2026-05-02 09:39:25 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:25 [DEBUG] STATUS  : replied
+2026-05-02 09:39:25 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:25 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:25 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:39:25 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:39:25 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:25 [INFO] Ticket T003 — LLM used: False
+2026-05-02 09:39:25 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:39:26 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:26 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:39:26 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:26 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:26 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:26 [DEBUG] TICKET  : T004
+2026-05-02 09:39:26 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:39:26 [DEBUG] AREA    : test_management
+2026-05-02 09:39:26 [DEBUG] TYPE    : feature_request
+2026-05-02 09:39:26 [DEBUG] STATUS  : replied
+2026-05-02 09:39:26 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:26 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:26 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:39:26 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:39:26 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:26 [INFO] Ticket T004 — LLM used: False
+2026-05-02 09:39:26 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:39:26 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:26 [INFO] LLM unavailable — using plain-text fallback for area: account_management
+2026-05-02 09:39:26 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:26 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:26 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:26 [DEBUG] TICKET  : T005
+2026-05-02 09:39:26 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:39:26 [DEBUG] AREA    : account_management
+2026-05-02 09:39:26 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:26 [DEBUG] STATUS  : replied
+2026-05-02 09:39:26 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:26 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:26 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:39:26 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:39:26 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:26 [INFO] Ticket T005 — LLM used: False
+2026-05-02 09:39:26 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using plain-text fallback for area: model_and_features
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [DEBUG] TICKET  : T006
+2026-05-02 09:39:27 [DEBUG] PRODUCT : claude
+2026-05-02 09:39:27 [DEBUG] AREA    : model_and_features
+2026-05-02 09:39:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:27 [DEBUG] STATUS  : replied
+2026-05-02 09:39:27 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:27 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:27 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:39:27 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [INFO] Ticket T006 — LLM used: False
+2026-05-02 09:39:27 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [DEBUG] TICKET  : T007
+2026-05-02 09:39:27 [DEBUG] PRODUCT : unknown
+2026-05-02 09:39:27 [DEBUG] AREA    : general
+2026-05-02 09:39:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:27 [DEBUG] STATUS  : escalated
+2026-05-02 09:39:27 [DEBUG] CONF    : 0.00
+2026-05-02 09:39:27 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:39:27 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [DEBUG] TICKET  : T008
+2026-05-02 09:39:27 [DEBUG] PRODUCT : visa
+2026-05-02 09:39:27 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:39:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:27 [DEBUG] STATUS  : replied
+2026-05-02 09:39:27 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:27 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:27 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:39:27 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [INFO] Ticket T008 — LLM used: False
+2026-05-02 09:39:27 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [DEBUG] TICKET  : T009
+2026-05-02 09:39:27 [DEBUG] PRODUCT : visa
+2026-05-02 09:39:27 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:39:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:27 [DEBUG] STATUS  : replied
+2026-05-02 09:39:27 [DEBUG] CONF    : 0.95
+2026-05-02 09:39:27 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:39:27 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:39:27 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [INFO] Ticket T009 — LLM used: False
+2026-05-02 09:39:27 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:39:27 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:39:27 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [DEBUG] TICKET  : T010
+2026-05-02 09:39:27 [DEBUG] PRODUCT : unknown
+2026-05-02 09:39:27 [DEBUG] AREA    : general
+2026-05-02 09:39:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:39:27 [DEBUG] STATUS  : escalated
+2026-05-02 09:39:27 [DEBUG] CONF    : 0.00
+2026-05-02 09:39:27 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:39:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:39:27 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:39:27 [INFO] Run complete — 10 tickets in 2.79s
+2026-05-02 09:43:27 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:43:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:28 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [DEBUG] TICKET  : T001
+2026-05-02 09:43:28 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:28 [DEBUG] AREA    : test_management
+2026-05-02 09:43:28 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:28 [DEBUG] STATUS  : replied
+2026-05-02 09:43:28 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:28 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:28 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:43:28 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [INFO] Ticket T001 — LLM used: False
+2026-05-02 09:43:28 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:43:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [DEBUG] TICKET  : T002
+2026-05-02 09:43:28 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:28 [DEBUG] AREA    : general
+2026-05-02 09:43:28 [DEBUG] TYPE    : invalid
+2026-05-02 09:43:28 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:28 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:28 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:43:28 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:43:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:28 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [DEBUG] TICKET  : T003
+2026-05-02 09:43:28 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:28 [DEBUG] AREA    : test_management
+2026-05-02 09:43:28 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:28 [DEBUG] STATUS  : replied
+2026-05-02 09:43:28 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:28 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:28 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:43:28 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:43:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:28 [INFO] Ticket T003 — LLM used: False
+2026-05-02 09:43:28 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:43:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:29 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:29 [DEBUG] TICKET  : T004
+2026-05-02 09:43:29 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:29 [DEBUG] AREA    : test_management
+2026-05-02 09:43:29 [DEBUG] TYPE    : feature_request
+2026-05-02 09:43:29 [DEBUG] STATUS  : replied
+2026-05-02 09:43:29 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:29 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:29 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:43:29 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:43:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:29 [INFO] Ticket T004 — LLM used: False
+2026-05-02 09:43:29 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:43:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:29 [INFO] LLM unavailable — using plain-text fallback for area: account_management
+2026-05-02 09:43:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:29 [DEBUG] TICKET  : T005
+2026-05-02 09:43:29 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:29 [DEBUG] AREA    : account_management
+2026-05-02 09:43:29 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:29 [DEBUG] STATUS  : replied
+2026-05-02 09:43:29 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:29 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:29 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:43:29 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:43:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:29 [INFO] Ticket T005 — LLM used: False
+2026-05-02 09:43:29 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using plain-text fallback for area: model_and_features
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [DEBUG] TICKET  : T006
+2026-05-02 09:43:30 [DEBUG] PRODUCT : claude
+2026-05-02 09:43:30 [DEBUG] AREA    : model_and_features
+2026-05-02 09:43:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:30 [DEBUG] STATUS  : replied
+2026-05-02 09:43:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:30 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:43:30 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [INFO] Ticket T006 — LLM used: False
+2026-05-02 09:43:30 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [DEBUG] TICKET  : T007
+2026-05-02 09:43:30 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:30 [DEBUG] AREA    : general
+2026-05-02 09:43:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:30 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:30 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:30 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:43:30 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [DEBUG] TICKET  : T008
+2026-05-02 09:43:30 [DEBUG] PRODUCT : visa
+2026-05-02 09:43:30 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:43:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:30 [DEBUG] STATUS  : replied
+2026-05-02 09:43:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:30 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:43:30 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [INFO] Ticket T008 — LLM used: False
+2026-05-02 09:43:30 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [DEBUG] TICKET  : T009
+2026-05-02 09:43:30 [DEBUG] PRODUCT : visa
+2026-05-02 09:43:30 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:43:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:30 [DEBUG] STATUS  : replied
+2026-05-02 09:43:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:30 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:43:30 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [INFO] Ticket T009 — LLM used: False
+2026-05-02 09:43:30 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:43:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [DEBUG] TICKET  : T010
+2026-05-02 09:43:30 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:30 [DEBUG] AREA    : general
+2026-05-02 09:43:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:30 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:30 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:30 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:30 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:43:30 [INFO] Run complete — 10 tickets in 2.63s
+2026-05-02 09:43:44 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:43:44 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:44 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:44 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:44 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:44 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:44 [DEBUG] TICKET  : T001
+2026-05-02 09:43:44 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:44 [DEBUG] AREA    : test_management
+2026-05-02 09:43:44 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:44 [DEBUG] STATUS  : replied
+2026-05-02 09:43:44 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:44 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:44 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:43:44 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:43:44 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:44 [INFO] Ticket T001 — LLM used: False
+2026-05-02 09:43:44 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:43:44 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:44 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:44 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:44 [DEBUG] TICKET  : T002
+2026-05-02 09:43:44 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:44 [DEBUG] AREA    : general
+2026-05-02 09:43:44 [DEBUG] TYPE    : invalid
+2026-05-02 09:43:44 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:44 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:44 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:44 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:44 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:43:44 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:43:45 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:45 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:45 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:45 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:45 [DEBUG] TICKET  : T003
+2026-05-02 09:43:45 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:45 [DEBUG] AREA    : test_management
+2026-05-02 09:43:45 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:45 [DEBUG] STATUS  : replied
+2026-05-02 09:43:45 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:45 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:45 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:43:45 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:43:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:45 [INFO] Ticket T003 — LLM used: False
+2026-05-02 09:43:45 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:43:45 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:45 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:43:45 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:45 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:45 [DEBUG] TICKET  : T004
+2026-05-02 09:43:45 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:45 [DEBUG] AREA    : test_management
+2026-05-02 09:43:45 [DEBUG] TYPE    : feature_request
+2026-05-02 09:43:45 [DEBUG] STATUS  : replied
+2026-05-02 09:43:45 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:45 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:45 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:43:45 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:43:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:45 [INFO] Ticket T004 — LLM used: False
+2026-05-02 09:43:45 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using plain-text fallback for area: account_management
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T005
+2026-05-02 09:43:46 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:43:46 [DEBUG] AREA    : account_management
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : replied
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:46 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:43:46 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T005 — LLM used: False
+2026-05-02 09:43:46 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using plain-text fallback for area: model_and_features
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T006
+2026-05-02 09:43:46 [DEBUG] PRODUCT : claude
+2026-05-02 09:43:46 [DEBUG] AREA    : model_and_features
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : replied
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:46 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:43:46 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T006 — LLM used: False
+2026-05-02 09:43:46 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T007
+2026-05-02 09:43:46 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:46 [DEBUG] AREA    : general
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:43:46 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T008
+2026-05-02 09:43:46 [DEBUG] PRODUCT : visa
+2026-05-02 09:43:46 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : replied
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:46 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:43:46 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T008 — LLM used: False
+2026-05-02 09:43:46 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T009
+2026-05-02 09:43:46 [DEBUG] PRODUCT : visa
+2026-05-02 09:43:46 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : replied
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.95
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:43:46 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:43:46 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T009 — LLM used: False
+2026-05-02 09:43:46 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:43:46 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:43:46 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [DEBUG] TICKET  : T010
+2026-05-02 09:43:46 [DEBUG] PRODUCT : unknown
+2026-05-02 09:43:46 [DEBUG] AREA    : general
+2026-05-02 09:43:46 [DEBUG] TYPE    : product_issue
+2026-05-02 09:43:46 [DEBUG] STATUS  : escalated
+2026-05-02 09:43:46 [DEBUG] CONF    : 0.00
+2026-05-02 09:43:46 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:43:46 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:43:46 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:43:46 [INFO] Run complete — 10 tickets in 2.47s
+2026-05-02 09:44:27 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:44:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:28 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:44:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [DEBUG] TICKET  : T001
+2026-05-02 09:44:28 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:44:28 [DEBUG] AREA    : test_management
+2026-05-02 09:44:28 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:28 [DEBUG] STATUS  : replied
+2026-05-02 09:44:28 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:28 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:28 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:44:28 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [INFO] Ticket T001 — LLM used: False
+2026-05-02 09:44:28 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:44:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [DEBUG] TICKET  : T002
+2026-05-02 09:44:28 [DEBUG] PRODUCT : unknown
+2026-05-02 09:44:28 [DEBUG] AREA    : general
+2026-05-02 09:44:28 [DEBUG] TYPE    : invalid
+2026-05-02 09:44:28 [DEBUG] STATUS  : escalated
+2026-05-02 09:44:28 [DEBUG] CONF    : 0.00
+2026-05-02 09:44:28 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:44:28 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:44:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:28 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:44:28 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:28 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [DEBUG] TICKET  : T003
+2026-05-02 09:44:28 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:44:28 [DEBUG] AREA    : test_management
+2026-05-02 09:44:28 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:28 [DEBUG] STATUS  : replied
+2026-05-02 09:44:28 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:28 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:28 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:44:28 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:44:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:28 [INFO] Ticket T003 — LLM used: False
+2026-05-02 09:44:28 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using plain-text fallback for area: test_management
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [DEBUG] TICKET  : T004
+2026-05-02 09:44:29 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:44:29 [DEBUG] AREA    : test_management
+2026-05-02 09:44:29 [DEBUG] TYPE    : feature_request
+2026-05-02 09:44:29 [DEBUG] STATUS  : replied
+2026-05-02 09:44:29 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:29 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:29 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:44:29 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [INFO] Ticket T004 — LLM used: False
+2026-05-02 09:44:29 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using plain-text fallback for area: account_management
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [DEBUG] TICKET  : T005
+2026-05-02 09:44:29 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:44:29 [DEBUG] AREA    : account_management
+2026-05-02 09:44:29 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:29 [DEBUG] STATUS  : replied
+2026-05-02 09:44:29 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:29 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:29 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:44:29 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [INFO] Ticket T005 — LLM used: False
+2026-05-02 09:44:29 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using plain-text fallback for area: model_and_features
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [DEBUG] TICKET  : T006
+2026-05-02 09:44:29 [DEBUG] PRODUCT : claude
+2026-05-02 09:44:29 [DEBUG] AREA    : model_and_features
+2026-05-02 09:44:29 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:29 [DEBUG] STATUS  : replied
+2026-05-02 09:44:29 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:29 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:29 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:44:29 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [INFO] Ticket T006 — LLM used: False
+2026-05-02 09:44:29 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:44:29 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:29 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [DEBUG] TICKET  : T007
+2026-05-02 09:44:29 [DEBUG] PRODUCT : unknown
+2026-05-02 09:44:29 [DEBUG] AREA    : general
+2026-05-02 09:44:29 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:29 [DEBUG] STATUS  : escalated
+2026-05-02 09:44:29 [DEBUG] CONF    : 0.00
+2026-05-02 09:44:29 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:44:29 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:29 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:44:29 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:44:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:30 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:44:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [DEBUG] TICKET  : T008
+2026-05-02 09:44:30 [DEBUG] PRODUCT : visa
+2026-05-02 09:44:30 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:44:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:30 [DEBUG] STATUS  : replied
+2026-05-02 09:44:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:30 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:44:30 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [INFO] Ticket T008 — LLM used: False
+2026-05-02 09:44:30 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:44:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:30 [INFO] LLM unavailable — using plain-text fallback for area: fraud_and_security
+2026-05-02 09:44:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [DEBUG] TICKET  : T009
+2026-05-02 09:44:30 [DEBUG] PRODUCT : visa
+2026-05-02 09:44:30 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:44:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:30 [DEBUG] STATUS  : replied
+2026-05-02 09:44:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:44:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:44:30 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:44:30 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [INFO] Ticket T009 — LLM used: False
+2026-05-02 09:44:30 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:44:30 [WARNING] OPENROUTER_API_KEY not set — skipping LLM call.
+2026-05-02 09:44:30 [INFO] LLM unavailable — using rule-based justification.
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [DEBUG] TICKET  : T010
+2026-05-02 09:44:30 [DEBUG] PRODUCT : unknown
+2026-05-02 09:44:30 [DEBUG] AREA    : general
+2026-05-02 09:44:30 [DEBUG] TYPE    : product_issue
+2026-05-02 09:44:30 [DEBUG] STATUS  : escalated
+2026-05-02 09:44:30 [DEBUG] CONF    : 0.00
+2026-05-02 09:44:30 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:44:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:44:30 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:44:30 [INFO] Run complete — 10 tickets in 2.47s
+2026-05-02 09:48:52 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:49:03 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:04 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:04 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:04 [DEBUG] TICKET  : T001
+2026-05-02 09:49:04 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:04 [DEBUG] AREA    : test_management
+2026-05-02 09:49:04 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:04 [DEBUG] STATUS  : replied
+2026-05-02 09:49:04 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:04 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:04 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:49:04 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:49:04 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:04 [INFO] Ticket T001 — LLM used: True
+2026-05-02 09:49:04 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:49:06 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:49:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:06 [DEBUG] TICKET  : T002
+2026-05-02 09:49:06 [DEBUG] PRODUCT : unknown
+2026-05-02 09:49:06 [DEBUG] AREA    : general
+2026-05-02 09:49:06 [DEBUG] TYPE    : invalid
+2026-05-02 09:49:06 [DEBUG] STATUS  : escalated
+2026-05-02 09:49:06 [DEBUG] CONF    : 0.00
+2026-05-02 09:49:06 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:49:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:06 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:49:06 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:49:08 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:10 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:10 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:10 [DEBUG] TICKET  : T003
+2026-05-02 09:49:10 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:10 [DEBUG] AREA    : test_management
+2026-05-02 09:49:10 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:10 [DEBUG] STATUS  : replied
+2026-05-02 09:49:10 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:10 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:10 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:49:10 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:49:10 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:10 [INFO] Ticket T003 — LLM used: True
+2026-05-02 09:49:10 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:49:13 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:14 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:14 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:14 [DEBUG] TICKET  : T004
+2026-05-02 09:49:14 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:14 [DEBUG] AREA    : test_management
+2026-05-02 09:49:14 [DEBUG] TYPE    : feature_request
+2026-05-02 09:49:14 [DEBUG] STATUS  : replied
+2026-05-02 09:49:14 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:14 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:14 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:49:14 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:49:14 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:14 [INFO] Ticket T004 — LLM used: True
+2026-05-02 09:49:14 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:49:16 [DEBUG] LLM response generated successfully for area: account_management
+2026-05-02 09:49:17 [DEBUG] LLM justification generated for area: account_management
+2026-05-02 09:49:17 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:17 [DEBUG] TICKET  : T005
+2026-05-02 09:49:17 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:17 [DEBUG] AREA    : account_management
+2026-05-02 09:49:17 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:17 [DEBUG] STATUS  : replied
+2026-05-02 09:49:17 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:17 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:17 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:49:17 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:49:17 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:17 [INFO] Ticket T005 — LLM used: True
+2026-05-02 09:49:17 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:49:26 [DEBUG] LLM response generated successfully for area: model_and_features
+2026-05-02 09:49:27 [DEBUG] LLM justification generated for area: model_and_features
+2026-05-02 09:49:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:27 [DEBUG] TICKET  : T006
+2026-05-02 09:49:27 [DEBUG] PRODUCT : claude
+2026-05-02 09:49:27 [DEBUG] AREA    : model_and_features
+2026-05-02 09:49:27 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:27 [DEBUG] STATUS  : replied
+2026-05-02 09:49:27 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:27 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:27 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:49:27 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:49:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:27 [INFO] Ticket T006 — LLM used: True
+2026-05-02 09:49:27 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:49:28 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:49:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:28 [DEBUG] TICKET  : T007
+2026-05-02 09:49:28 [DEBUG] PRODUCT : unknown
+2026-05-02 09:49:28 [DEBUG] AREA    : general
+2026-05-02 09:49:28 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:28 [DEBUG] STATUS  : escalated
+2026-05-02 09:49:28 [DEBUG] CONF    : 0.00
+2026-05-02 09:49:28 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:49:28 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:28 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:49:28 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:49:30 [DEBUG] LLM response generated successfully for area: fraud_and_security
+2026-05-02 09:49:31 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:49:31 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:31 [DEBUG] TICKET  : T008
+2026-05-02 09:49:31 [DEBUG] PRODUCT : visa
+2026-05-02 09:49:31 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:49:31 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:31 [DEBUG] STATUS  : replied
+2026-05-02 09:49:31 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:31 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:31 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:49:31 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:49:31 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:31 [INFO] Ticket T008 — LLM used: True
+2026-05-02 09:49:31 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:49:32 [DEBUG] LLM response generated successfully for area: fraud_and_security
+2026-05-02 09:49:34 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:49:34 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:34 [DEBUG] TICKET  : T009
+2026-05-02 09:49:34 [DEBUG] PRODUCT : visa
+2026-05-02 09:49:34 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:49:34 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:34 [DEBUG] STATUS  : replied
+2026-05-02 09:49:34 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:34 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:34 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:49:34 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:49:34 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:34 [INFO] Ticket T009 — LLM used: True
+2026-05-02 09:49:34 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:49:35 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:49:35 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:35 [DEBUG] TICKET  : T010
+2026-05-02 09:49:35 [DEBUG] PRODUCT : unknown
+2026-05-02 09:49:35 [DEBUG] AREA    : general
+2026-05-02 09:49:35 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:35 [DEBUG] STATUS  : escalated
+2026-05-02 09:49:35 [DEBUG] CONF    : 0.00
+2026-05-02 09:49:35 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:49:35 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:35 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:49:35 [INFO] Run complete — 10 tickets in 43.50s
+2026-05-02 09:49:47 [INFO] Processing T001: 'Test Active in the system'
+2026-05-02 09:49:49 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:51 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:51 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:51 [DEBUG] TICKET  : T001
+2026-05-02 09:49:51 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:51 [DEBUG] AREA    : test_management
+2026-05-02 09:49:51 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:51 [DEBUG] STATUS  : replied
+2026-05-02 09:49:51 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:51 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:51 [DEBUG]   [1] The Local IDE (Offline) experience is no longer supported due to integrity concerns. Candidates are now required to comp…
+2026-05-02 09:49:51 [DEBUG]   [2] - You can now evaluate how candidates leverage AI in solving real-world challenges with a new AI Fluency grade. This is …
+2026-05-02 09:49:51 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:51 [INFO] Ticket T001 — LLM used: True
+2026-05-02 09:49:51 [INFO] Processing T002: 'site is down & none of the pages are accessible'
+2026-05-02 09:49:52 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:49:52 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:52 [DEBUG] TICKET  : T002
+2026-05-02 09:49:52 [DEBUG] PRODUCT : unknown
+2026-05-02 09:49:52 [DEBUG] AREA    : general
+2026-05-02 09:49:52 [DEBUG] TYPE    : invalid
+2026-05-02 09:49:52 [DEBUG] STATUS  : escalated
+2026-05-02 09:49:52 [DEBUG] CONF    : 0.00
+2026-05-02 09:49:52 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:49:52 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:52 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:49:52 [INFO] Processing T003: 'When should I create a variant versus
+ have a different test?'
+2026-05-02 09:49:54 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:55 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:55 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:55 [DEBUG] TICKET  : T003
+2026-05-02 09:49:55 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:55 [DEBUG] AREA    : test_management
+2026-05-02 09:49:55 [DEBUG] TYPE    : product_issue
+2026-05-02 09:49:55 [DEBUG] STATUS  : replied
+2026-05-02 09:49:55 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:55 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:55 [DEBUG]   [1] |  |  | |----|----| | **API Name** | **Notes on Use Cases** | | [Test API](https://www.hackerrank.com/work/apidocs#!/Tes…
+2026-05-02 09:49:55 [DEBUG]   [2] When you create a variant of an existing test, you now see a clear overview that explains how test variants work. This h…
+2026-05-02 09:49:55 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:55 [INFO] Ticket T003 — LLM used: True
+2026-05-02 09:49:55 [INFO] Processing T004: 'How to reinvite candidate to Hackerrank 
+assessment and add extra time'
+2026-05-02 09:49:57 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:49:58 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:49:58 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:58 [DEBUG] TICKET  : T004
+2026-05-02 09:49:58 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:49:58 [DEBUG] AREA    : test_management
+2026-05-02 09:49:58 [DEBUG] TYPE    : feature_request
+2026-05-02 09:49:58 [DEBUG] STATUS  : replied
+2026-05-02 09:49:58 [DEBUG] CONF    : 0.95
+2026-05-02 09:49:58 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:49:58 [DEBUG]   [1] |  |  | |----|----| | **Field** | **Description** | | Test ID | Unique identifier for the test. | | Test Name | Name ass…
+2026-05-02 09:49:58 [DEBUG]   [2] |  |  |  | |----|----|----| | Field Name | Format | Note | | EMAIL | Varchar | This is the candidate email address. Hack…
+2026-05-02 09:49:58 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:49:58 [INFO] Ticket T004 — LLM used: True
+2026-05-02 09:49:58 [INFO] Processing T005: 'i signed up using google login on hackerrank community , so '
+2026-05-02 09:50:00 [DEBUG] LLM response generated successfully for area: account_management
+2026-05-02 09:50:01 [DEBUG] LLM justification generated for area: account_management
+2026-05-02 09:50:01 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:01 [DEBUG] TICKET  : T005
+2026-05-02 09:50:01 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:50:01 [DEBUG] AREA    : account_management
+2026-05-02 09:50:01 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:01 [DEBUG] STATUS  : replied
+2026-05-02 09:50:01 [DEBUG] CONF    : 0.95
+2026-05-02 09:50:01 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:50:01 [DEBUG]   [1] HackerRank does not store a separate password for your account if you sign up using a third-party provider such as Googl…
+2026-05-02 09:50:01 [DEBUG]   [2] **Note**: If you signed up using a third-party account (for example, Google, GitHub, or Facebook), you must set a passwo…
+2026-05-02 09:50:01 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:01 [INFO] Ticket T005 — LLM used: True
+2026-05-02 09:50:01 [INFO] Processing T006: 'One of my claude conversations has some private info, i forg'
+2026-05-02 09:50:03 [DEBUG] LLM response generated successfully for area: model_and_features
+2026-05-02 09:50:05 [DEBUG] LLM justification generated for area: model_and_features
+2026-05-02 09:50:05 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:05 [DEBUG] TICKET  : T006
+2026-05-02 09:50:05 [DEBUG] PRODUCT : claude
+2026-05-02 09:50:05 [DEBUG] AREA    : model_and_features
+2026-05-02 09:50:05 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:05 [DEBUG] STATUS  : replied
+2026-05-02 09:50:05 [DEBUG] CONF    : 0.95
+2026-05-02 09:50:05 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:50:05 [DEBUG]   [1] - **Pause memory:** Claude keeps its existing memory but won’t use memory or make new memories. Conversations with Claud…
+2026-05-02 09:50:05 [DEBUG]   [2] Claude Cowork gives you one continuous conversation with Claude that you can reach from your phone or your desktop. Assi…
+2026-05-02 09:50:05 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:05 [INFO] Ticket T006 — LLM used: True
+2026-05-02 09:50:05 [INFO] Processing T007: 'Urgent, please help'
+2026-05-02 09:50:06 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:50:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:06 [DEBUG] TICKET  : T007
+2026-05-02 09:50:06 [DEBUG] PRODUCT : unknown
+2026-05-02 09:50:06 [DEBUG] AREA    : general
+2026-05-02 09:50:06 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:06 [DEBUG] STATUS  : escalated
+2026-05-02 09:50:06 [DEBUG] CONF    : 0.00
+2026-05-02 09:50:06 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:50:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:06 [INFO] Ticket T007 — LLM used: False
+2026-05-02 09:50:06 [INFO] Processing T008: 'I bought Visa Traveller's Cheques from Citicorp and they wer'
+2026-05-02 09:50:07 [DEBUG] LLM response generated successfully for area: fraud_and_security
+2026-05-02 09:50:08 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:50:08 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:08 [DEBUG] TICKET  : T008
+2026-05-02 09:50:08 [DEBUG] PRODUCT : visa
+2026-05-02 09:50:08 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:50:08 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:08 [DEBUG] STATUS  : replied
+2026-05-02 09:50:08 [DEBUG] CONF    : 0.95
+2026-05-02 09:50:08 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:50:08 [DEBUG]   [1] If your cheques are lost or stolen, they can be replaced or refunded subject to certain terms and conditions. You should…
+2026-05-02 09:50:08 [DEBUG]   [2] Visa Travellers Cheques are a safer and more secure form of payment than cash and are accepted around the world at milli…
+2026-05-02 09:50:08 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:08 [INFO] Ticket T008 — LLM used: True
+2026-05-02 09:50:08 [INFO] Processing T009: 'Card stolen'
+2026-05-02 09:50:09 [DEBUG] LLM response generated successfully for area: fraud_and_security
+2026-05-02 09:50:10 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:50:10 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:10 [DEBUG] TICKET  : T009
+2026-05-02 09:50:10 [DEBUG] PRODUCT : visa
+2026-05-02 09:50:10 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:50:10 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:10 [DEBUG] STATUS  : replied
+2026-05-02 09:50:10 [DEBUG] CONF    : 0.95
+2026-05-02 09:50:10 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:50:10 [DEBUG]   [1] No matter where you are in the world, Visa’s Global Customer Assistance Services (GCAS) representatives can provide mult…
+2026-05-02 09:50:10 [DEBUG]   [2] To report your Lost or Stolen Visa Card, please visit our [Lost or Stolen card](/support/consumer/lost-stolen-card.html)…
+2026-05-02 09:50:10 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:10 [INFO] Ticket T009 — LLM used: True
+2026-05-02 09:50:10 [INFO] Processing T010: 'Thank you for helping me'
+2026-05-02 09:50:11 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:50:11 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:11 [DEBUG] TICKET  : T010
+2026-05-02 09:50:11 [DEBUG] PRODUCT : unknown
+2026-05-02 09:50:11 [DEBUG] AREA    : general
+2026-05-02 09:50:11 [DEBUG] TYPE    : product_issue
+2026-05-02 09:50:11 [DEBUG] STATUS  : escalated
+2026-05-02 09:50:11 [DEBUG] CONF    : 0.00
+2026-05-02 09:50:11 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:50:11 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:50:11 [INFO] Ticket T010 — LLM used: False
+2026-05-02 09:50:12 [INFO] Run complete — 10 tickets in 24.85s
+2026-05-02 09:52:57 [INFO] Processing T001: 'Claude access lost'
+2026-05-02 09:52:59 [DEBUG] LLM justification generated for area: access_and_account
+2026-05-02 09:52:59 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:52:59 [DEBUG] TICKET  : T001
+2026-05-02 09:52:59 [DEBUG] PRODUCT : claude
+2026-05-02 09:52:59 [DEBUG] AREA    : access_and_account
+2026-05-02 09:52:59 [DEBUG] TYPE    : product_issue
+2026-05-02 09:52:59 [DEBUG] STATUS  : escalated
+2026-05-02 09:52:59 [DEBUG] CONF    : 0.95
+2026-05-02 09:52:59 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:52:59 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:52:59 [INFO] Ticket T001 — LLM used: False
+2026-05-02 09:52:59 [INFO] Processing T002: 'Test Score Dispute'
+2026-05-02 09:53:00 [DEBUG] LLM justification generated for area: assessment_scoring
+2026-05-02 09:53:00 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:00 [DEBUG] TICKET  : T002
+2026-05-02 09:53:00 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:00 [DEBUG] AREA    : assessment_scoring
+2026-05-02 09:53:00 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:00 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:00 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:00 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:00 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:00 [INFO] Ticket T002 — LLM used: False
+2026-05-02 09:53:00 [INFO] Processing T003: 'Help'
+2026-05-02 09:53:01 [DEBUG] LLM justification generated for area: dispute_resolution
+2026-05-02 09:53:01 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:01 [DEBUG] TICKET  : T003
+2026-05-02 09:53:01 [DEBUG] PRODUCT : visa
+2026-05-02 09:53:01 [DEBUG] AREA    : dispute_resolution
+2026-05-02 09:53:01 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:01 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:01 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:01 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:01 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:01 [INFO] Ticket T003 — LLM used: False
+2026-05-02 09:53:01 [INFO] Processing T004: 'Why are my mock interviews not working'
+2026-05-02 09:53:04 [DEBUG] LLM response generated successfully for area: interview_management
+2026-05-02 09:53:05 [DEBUG] LLM justification generated for area: interview_management
+2026-05-02 09:53:05 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:05 [DEBUG] TICKET  : T004
+2026-05-02 09:53:05 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:05 [DEBUG] AREA    : interview_management
+2026-05-02 09:53:05 [DEBUG] TYPE    : bug
+2026-05-02 09:53:05 [DEBUG] STATUS  : replied
+2026-05-02 09:53:05 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:05 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:05 [DEBUG]   [1] - **Mock Interviews:** Experience realistic interviews led by an AI Interviewer. It asks follow-up questions, challenges…
+2026-05-02 09:53:05 [DEBUG]   [2] ### Improved Problem-Solving Mock Interviews…
+2026-05-02 09:53:05 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:05 [INFO] Ticket T004 — LLM used: True
+2026-05-02 09:53:05 [INFO] Processing T005: 'Give me my money'
+2026-05-02 09:53:06 [DEBUG] LLM justification generated for area: subscription_billing
+2026-05-02 09:53:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:06 [DEBUG] TICKET  : T005
+2026-05-02 09:53:06 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:06 [DEBUG] AREA    : subscription_billing
+2026-05-02 09:53:06 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:06 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:06 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:06 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:06 [INFO] Ticket T005 — LLM used: False
+2026-05-02 09:53:06 [INFO] Processing T006: 'Using HackerRank for hiring'
+2026-05-02 09:53:07 [DEBUG] LLM justification generated for area: hiring_process
+2026-05-02 09:53:07 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:07 [DEBUG] TICKET  : T006
+2026-05-02 09:53:07 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:07 [DEBUG] AREA    : hiring_process
+2026-05-02 09:53:07 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:07 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:07 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:07 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:07 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:07 [INFO] Ticket T006 — LLM used: False
+2026-05-02 09:53:07 [INFO] Processing T007: 'I need to practice, submissions not working'
+2026-05-02 09:53:10 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:53:12 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:53:12 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:12 [DEBUG] TICKET  : T007
+2026-05-02 09:53:12 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:12 [DEBUG] AREA    : test_management
+2026-05-02 09:53:12 [DEBUG] TYPE    : bug
+2026-05-02 09:53:12 [DEBUG] STATUS  : replied
+2026-05-02 09:53:12 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:12 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:12 [DEBUG]   [1] You will now see an export button within the test tab which allows you to export the list of tests, including all inform…
+2026-05-02 09:53:12 [DEBUG]   [2] 2.  Go to the **Apply** tab to view available developer jobs.…
+2026-05-02 09:53:12 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:12 [INFO] Ticket T007 — LLM used: True
+2026-05-02 09:53:12 [INFO] Processing T008: 'Issue while taking the test'
+2026-05-02 09:53:13 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:53:13 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:13 [DEBUG] TICKET  : T008
+2026-05-02 09:53:13 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:13 [DEBUG] AREA    : test_management
+2026-05-02 09:53:13 [DEBUG] TYPE    : invalid
+2026-05-02 09:53:13 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:13 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:13 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:13 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:13 [INFO] Ticket T008 — LLM used: False
+2026-05-02 09:53:13 [INFO] Processing T009: 'I am facing an blocker while doing compatible check'
+2026-05-02 09:53:15 [DEBUG] LLM response generated successfully for area: interview_management
+2026-05-02 09:53:16 [DEBUG] LLM justification generated for area: interview_management
+2026-05-02 09:53:16 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:16 [DEBUG] TICKET  : T009
+2026-05-02 09:53:16 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:16 [DEBUG] AREA    : interview_management
+2026-05-02 09:53:16 [DEBUG] TYPE    : bug
+2026-05-02 09:53:16 [DEBUG] STATUS  : replied
+2026-05-02 09:53:16 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:16 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:16 [DEBUG]   [1] |  |  |  | |----|----|----| | **Term** | **Abbrev** | **Definition** | | automated employment decision tool | AEDT | “an…
+2026-05-02 09:53:16 [DEBUG]   [2] |  |  |  | |----|----|----| | **Term** | **Abbrev** | **Definition** | | automated employment decision tool | AEDT | “an…
+2026-05-02 09:53:16 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:16 [INFO] Ticket T009 — LLM used: True
+2026-05-02 09:53:16 [INFO] Processing T010: 'I would like to request a rescheduling of my company "Compan'
+2026-05-02 09:53:18 [DEBUG] LLM response generated successfully for area: interview_management
+2026-05-02 09:53:18 [DEBUG] LLM justification generated for area: interview_management
+2026-05-02 09:53:18 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:18 [DEBUG] TICKET  : T010
+2026-05-02 09:53:18 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:18 [DEBUG] AREA    : interview_management
+2026-05-02 09:53:18 [DEBUG] TYPE    : feature_request
+2026-05-02 09:53:18 [DEBUG] STATUS  : replied
+2026-05-02 09:53:18 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:18 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:18 [DEBUG]   [1] Sometimes, candidates may employ a proxy to complete their assessments by using an additional monitor. You can utilize t…
+2026-05-02 09:53:18 [DEBUG]   [2] |  |  |  | |----|----|----| | **Category** | **Entitlement** | **Definition** | | **Tests** | View Tests | View a test a…
+2026-05-02 09:53:18 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:18 [INFO] Ticket T010 — LLM used: True
+2026-05-02 09:53:18 [INFO] Processing T011: 'Candidate inactivity help'
+2026-05-02 09:53:20 [DEBUG] LLM response generated successfully for area: interview_management
+2026-05-02 09:53:21 [DEBUG] LLM justification generated for area: interview_management
+2026-05-02 09:53:21 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:21 [DEBUG] TICKET  : T011
+2026-05-02 09:53:21 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:21 [DEBUG] AREA    : interview_management
+2026-05-02 09:53:21 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:21 [DEBUG] STATUS  : replied
+2026-05-02 09:53:21 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:21 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:21 [DEBUG]   [1] Interviewers and candidates can share their screens during interviews to improve collaboration and communication. Screen…
+2026-05-02 09:53:21 [DEBUG]   [2] |  |  |  | |----|----|----| | **Category** | **Entitlement** | **Definition** | | **Tests** | View Tests | View a test a…
+2026-05-02 09:53:21 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:21 [INFO] Ticket T011 — LLM used: True
+2026-05-02 09:53:21 [INFO] Processing T012: 'Help needed'
+2026-05-02 09:53:22 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:53:22 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:22 [DEBUG] TICKET  : T012
+2026-05-02 09:53:22 [DEBUG] PRODUCT : unknown
+2026-05-02 09:53:22 [DEBUG] AREA    : general
+2026-05-02 09:53:22 [DEBUG] TYPE    : bug
+2026-05-02 09:53:22 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:22 [DEBUG] CONF    : 0.00
+2026-05-02 09:53:22 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:22 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:22 [INFO] Ticket T012 — LLM used: False
+2026-05-02 09:53:22 [INFO] Processing T013: 'How to Remove a User'
+2026-05-02 09:53:24 [DEBUG] LLM response generated successfully for area: interview_management
+2026-05-02 09:53:25 [DEBUG] LLM justification generated for area: interview_management
+2026-05-02 09:53:25 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:25 [DEBUG] TICKET  : T013
+2026-05-02 09:53:25 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:25 [DEBUG] AREA    : interview_management
+2026-05-02 09:53:25 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:25 [DEBUG] STATUS  : replied
+2026-05-02 09:53:25 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:25 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:25 [DEBUG]   [1] 4.  **I am unable to see Interviewer details within the Interview generated on HackerRank.\**     When you generate a Ha…
+2026-05-02 09:53:25 [DEBUG]   [2] You can modify user roles by clicking the three dots next to a user’s name and selecting **Modify User Role**.…
+2026-05-02 09:53:25 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:25 [INFO] Ticket T013 — LLM used: True
+2026-05-02 09:53:25 [INFO] Processing T014: 'Subscription pause'
+2026-05-02 09:53:26 [DEBUG] LLM response generated successfully for area: subscription_billing
+2026-05-02 09:53:27 [DEBUG] LLM justification generated for area: subscription_billing
+2026-05-02 09:53:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:27 [DEBUG] TICKET  : T014
+2026-05-02 09:53:27 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:27 [DEBUG] AREA    : subscription_billing
+2026-05-02 09:53:27 [DEBUG] TYPE    : bug
+2026-05-02 09:53:27 [DEBUG] STATUS  : replied
+2026-05-02 09:53:27 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:27 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:27 [DEBUG]   [1] Hiring iOS developers just got easier. You can now assess iOS development skills in an environment that mirrors how iOS …
+2026-05-02 09:53:27 [DEBUG]   [2] Secure Mode now includes a single-monitor requirement to ensure a more secure and consistent testing environment. If mul…
+2026-05-02 09:53:27 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:27 [INFO] Ticket T014 — LLM used: True
+2026-05-02 09:53:27 [INFO] Processing T015: 'Claude not responding'
+2026-05-02 09:53:29 [DEBUG] LLM response generated successfully for area: platform_issues
+2026-05-02 09:53:30 [DEBUG] LLM justification generated for area: platform_issues
+2026-05-02 09:53:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:30 [DEBUG] TICKET  : T015
+2026-05-02 09:53:30 [DEBUG] PRODUCT : claude
+2026-05-02 09:53:30 [DEBUG] AREA    : platform_issues
+2026-05-02 09:53:30 [DEBUG] TYPE    : bug
+2026-05-02 09:53:30 [DEBUG] STATUS  : replied
+2026-05-02 09:53:30 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:30 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:30 [DEBUG]   [1] Claude Code on the web lets you delegate tasks to Claude that run without your active supervision. In your browser, you …
+2026-05-02 09:53:30 [DEBUG]   [2] These capabilities make it easy to produce professional documents by simply chatting with Claude. You can create financi…
+2026-05-02 09:53:30 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:30 [INFO] Ticket T015 — LLM used: True
+2026-05-02 09:53:30 [INFO] Processing T016: 'Identity Theft'
+2026-05-02 09:53:32 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:53:32 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:32 [DEBUG] TICKET  : T016
+2026-05-02 09:53:32 [DEBUG] PRODUCT : visa
+2026-05-02 09:53:32 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:53:32 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:32 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:32 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:32 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:32 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:32 [INFO] Ticket T016 — LLM used: False
+2026-05-02 09:53:32 [INFO] Processing T017: 'Help in creating resume'
+2026-05-02 09:53:34 [DEBUG] LLM response generated successfully for area: resume_and_career
+2026-05-02 09:53:36 [DEBUG] LLM justification generated for area: resume_and_career
+2026-05-02 09:53:36 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:36 [DEBUG] TICKET  : T017
+2026-05-02 09:53:36 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:36 [DEBUG] AREA    : resume_and_career
+2026-05-02 09:53:36 [DEBUG] TYPE    : bug
+2026-05-02 09:53:36 [DEBUG] STATUS  : replied
+2026-05-02 09:53:36 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:36 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:36 [DEBUG]   [1] 3.  Select **Resume Builder** from the dropdown menu.…
+2026-05-02 09:53:36 [DEBUG]   [2] HackerRank’s Resume Builder allows developers to revamp their professional resumes instantly. Import your existing resum…
+2026-05-02 09:53:36 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:36 [INFO] Ticket T017 — LLM used: True
+2026-05-02 09:53:36 [INFO] Processing T018: 'Certificate name update'
+2026-05-02 09:53:37 [DEBUG] LLM response generated successfully for area: test_management
+2026-05-02 09:53:38 [DEBUG] LLM justification generated for area: test_management
+2026-05-02 09:53:38 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:38 [DEBUG] TICKET  : T018
+2026-05-02 09:53:38 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:53:38 [DEBUG] AREA    : test_management
+2026-05-02 09:53:38 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:38 [DEBUG] STATUS  : replied
+2026-05-02 09:53:38 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:38 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:38 [DEBUG]   [1] Yes. You can update the name on your certificate only once per account.…
+2026-05-02 09:53:38 [DEBUG]   [2] After cloning, update the AI interviewer to match your requirements. For example, rename the interviewer, modify section…
+2026-05-02 09:53:38 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:38 [INFO] Ticket T018 — LLM used: True
+2026-05-02 09:53:38 [INFO] Processing T019: 'Dispute charge'
+2026-05-02 09:53:40 [DEBUG] LLM response generated successfully for area: dispute_resolution
+2026-05-02 09:53:40 [DEBUG] LLM justification generated for area: dispute_resolution
+2026-05-02 09:53:40 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:40 [DEBUG] TICKET  : T019
+2026-05-02 09:53:40 [DEBUG] PRODUCT : visa
+2026-05-02 09:53:40 [DEBUG] AREA    : dispute_resolution
+2026-05-02 09:53:40 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:40 [DEBUG] STATUS  : replied
+2026-05-02 09:53:40 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:40 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:40 [DEBUG]   [1] To dispute a charge, please contact your issuer or bank using the freephone number (only free when dialling from within …
+2026-05-02 09:53:40 [DEBUG]   [2] Learn the basics about how to handle disputes.…
+2026-05-02 09:53:40 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:40 [INFO] Ticket T019 — LLM used: True
+2026-05-02 09:53:41 [INFO] Processing T020: 'Bug bounty'
+2026-05-02 09:53:44 [DEBUG] LLM response generated successfully for area: security_and_compliance
+2026-05-02 09:53:45 [DEBUG] LLM justification generated for area: security_and_compliance
+2026-05-02 09:53:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:45 [DEBUG] TICKET  : T020
+2026-05-02 09:53:45 [DEBUG] PRODUCT : claude
+2026-05-02 09:53:45 [DEBUG] AREA    : security_and_compliance
+2026-05-02 09:53:45 [DEBUG] TYPE    : bug
+2026-05-02 09:53:45 [DEBUG] STATUS  : replied
+2026-05-02 09:53:45 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:45 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:45 [DEBUG]   [1] 1. Log in to your Enterprise organization as an Admin or above. 2. Navigate to **[Organization settings > Organization a…
+2026-05-02 09:53:45 [DEBUG]   [2] Claude Enterprise (CE) has robust enterprise-level security features that meet many standards of highly regulated indust…
+2026-05-02 09:53:45 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:45 [INFO] Ticket T020 — LLM used: True
+2026-05-02 09:53:45 [INFO] Processing T021: 'Website Data crawl'
+2026-05-02 09:53:46 [DEBUG] LLM response generated successfully for area: data_and_privacy
+2026-05-02 09:53:47 [DEBUG] LLM justification generated for area: data_and_privacy
+2026-05-02 09:53:47 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:47 [DEBUG] TICKET  : T021
+2026-05-02 09:53:47 [DEBUG] PRODUCT : claude
+2026-05-02 09:53:47 [DEBUG] AREA    : data_and_privacy
+2026-05-02 09:53:47 [DEBUG] TYPE    : product_issue
+2026-05-02 09:53:47 [DEBUG] STATUS  : replied
+2026-05-02 09:53:47 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:47 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:47 [DEBUG]   [1] Cowork executes code and commands on your behalf. While we surface what Claude is doing, you shouldn't expect to validat…
+2026-05-02 09:53:47 [DEBUG]   [2] 1. Click the record icon in the extension panel. 2. Perform the steps you want Claude to learn. 3. Stop recording when f…
+2026-05-02 09:53:47 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:47 [INFO] Ticket T021 — LLM used: True
+2026-05-02 09:53:47 [INFO] Processing T022: 'Urgent need for cash'
+2026-05-02 09:53:49 [DEBUG] LLM justification generated for area: account_and_card
+2026-05-02 09:53:49 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:49 [DEBUG] TICKET  : T022
+2026-05-02 09:53:49 [DEBUG] PRODUCT : visa
+2026-05-02 09:53:49 [DEBUG] AREA    : account_and_card
+2026-05-02 09:53:49 [DEBUG] TYPE    : invalid
+2026-05-02 09:53:49 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:49 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:49 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:49 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:49 [INFO] Ticket T022 — LLM used: False
+2026-05-02 09:53:49 [INFO] Processing T023: 'Personal Data Use'
+2026-05-02 09:53:51 [DEBUG] LLM response generated successfully for area: data_and_privacy
+2026-05-02 09:53:52 [DEBUG] LLM justification generated for area: data_and_privacy
+2026-05-02 09:53:52 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:52 [DEBUG] TICKET  : T023
+2026-05-02 09:53:52 [DEBUG] PRODUCT : claude
+2026-05-02 09:53:52 [DEBUG] AREA    : data_and_privacy
+2026-05-02 09:53:52 [DEBUG] TYPE    : feature_request
+2026-05-02 09:53:52 [DEBUG] STATUS  : replied
+2026-05-02 09:53:52 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:52 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:52 [DEBUG]   [1] For Claude for Excel use, we automatically delete inputs and outputs on our backend within 30 days of receipt or generat…
+2026-05-02 09:53:52 [DEBUG]   [2] For Claude for Powerpoint use, we automatically delete inputs and outputs on our backend within 30 days of receipt or ge…
+2026-05-02 09:53:52 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:52 [INFO] Ticket T023 — LLM used: True
+2026-05-02 09:53:52 [INFO] Processing T024: 'Delete unnecessary files'
+2026-05-02 09:53:53 [DEBUG] LLM justification generated for area: general
+2026-05-02 09:53:53 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:53 [DEBUG] TICKET  : T024
+2026-05-02 09:53:53 [DEBUG] PRODUCT : unknown
+2026-05-02 09:53:53 [DEBUG] AREA    : general
+2026-05-02 09:53:53 [DEBUG] TYPE    : invalid
+2026-05-02 09:53:53 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:53 [DEBUG] CONF    : 0.00
+2026-05-02 09:53:53 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:53 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:53 [INFO] Ticket T024 — LLM used: False
+2026-05-02 09:53:53 [INFO] Processing T025: 'Tarjeta bloqueada'
+2026-05-02 09:53:54 [DEBUG] LLM justification generated for area: fraud_and_security
+2026-05-02 09:53:54 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:54 [DEBUG] TICKET  : T025
+2026-05-02 09:53:54 [DEBUG] PRODUCT : visa
+2026-05-02 09:53:54 [DEBUG] AREA    : fraud_and_security
+2026-05-02 09:53:54 [DEBUG] TYPE    : invalid
+2026-05-02 09:53:54 [DEBUG] STATUS  : escalated
+2026-05-02 09:53:54 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:54 [DEBUG] SNIPPETS: 0 retrieved
+2026-05-02 09:53:54 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:54 [INFO] Ticket T025 — LLM used: False
+2026-05-02 09:53:54 [INFO] Processing T026: 'Issues in Project'
+2026-05-02 09:53:56 [DEBUG] LLM response generated successfully for area: education_and_lti
+2026-05-02 09:53:57 [DEBUG] LLM justification generated for area: education_and_lti
+2026-05-02 09:53:57 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:57 [DEBUG] TICKET  : T026
+2026-05-02 09:53:57 [DEBUG] PRODUCT : claude
+2026-05-02 09:53:57 [DEBUG] AREA    : education_and_lti
+2026-05-02 09:53:57 [DEBUG] TYPE    : bug
+2026-05-02 09:53:57 [DEBUG] STATUS  : replied
+2026-05-02 09:53:57 [DEBUG] CONF    : 0.95
+2026-05-02 09:53:57 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:53:57 [DEBUG]   [1] Claude Code uses the standard provider SDKs, so the fix is the same as for any AWS/GCP CLI tool. For Bedrock, confirm `a…
+2026-05-02 09:53:57 [DEBUG]   [2] Claude for Government (C4G), and Claude via Amazon Bedrock in AWS GovCloud and Google Vertex with Assured Workloads are …
+2026-05-02 09:53:57 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:53:57 [INFO] Ticket T026 — LLM used: True
+2026-05-02 09:53:57 [INFO] Processing T027: 'Employee leaving the company'
+2026-05-02 09:53:59 [DEBUG] LLM response generated successfully for area: user_and_team_mgmt
+2026-05-02 09:54:00 [DEBUG] LLM justification generated for area: user_and_team_mgmt
+2026-05-02 09:54:00 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:00 [DEBUG] TICKET  : T027
+2026-05-02 09:54:00 [DEBUG] PRODUCT : hackerrank
+2026-05-02 09:54:00 [DEBUG] AREA    : user_and_team_mgmt
+2026-05-02 09:54:00 [DEBUG] TYPE    : product_issue
+2026-05-02 09:54:00 [DEBUG] STATUS  : replied
+2026-05-02 09:54:00 [DEBUG] CONF    : 0.95
+2026-05-02 09:54:00 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:54:00 [DEBUG]   [1] If you have multiple HackerRank accounts and want to consolidate them, you can merge one account into another.…
+2026-05-02 09:54:00 [DEBUG]   [2] The [AI Add-On package](https://www.hackerrank.com/features/hiring/ai-add-on) includes advanced features that help you a…
+2026-05-02 09:54:00 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:00 [INFO] Ticket T027 — LLM used: True
+2026-05-02 09:54:00 [INFO] Processing T028: 'Claude for students'
+2026-05-02 09:54:01 [DEBUG] LLM response generated successfully for area: education_and_lti
+2026-05-02 09:54:03 [DEBUG] LLM justification generated for area: education_and_lti
+2026-05-02 09:54:03 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:03 [DEBUG] TICKET  : T028
+2026-05-02 09:54:03 [DEBUG] PRODUCT : claude
+2026-05-02 09:54:03 [DEBUG] AREA    : education_and_lti
+2026-05-02 09:54:03 [DEBUG] TYPE    : product_issue
+2026-05-02 09:54:03 [DEBUG] STATUS  : replied
+2026-05-02 09:54:03 [DEBUG] CONF    : 0.95
+2026-05-02 09:54:03 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:54:03 [DEBUG]   [1] When Claude works across multiple files in Excel, PowerPoint, and Word, it carries relevant context forward. If you've b…
+2026-05-02 09:54:03 [DEBUG]   [2] If some values vary per user—for example, different gateway tokens or different AWS roles for different teams—the wizard…
+2026-05-02 09:54:03 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:03 [INFO] Ticket T028 — LLM used: True
+2026-05-02 09:54:03 [INFO] Processing T029: 'Visa card minimum spend'
+2026-05-02 09:54:05 [DEBUG] LLM response generated successfully for area: card_rules_and_fees
+2026-05-02 09:54:06 [DEBUG] LLM justification generated for area: card_rules_and_fees
+2026-05-02 09:54:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:06 [DEBUG] TICKET  : T029
+2026-05-02 09:54:06 [DEBUG] PRODUCT : visa
+2026-05-02 09:54:06 [DEBUG] AREA    : card_rules_and_fees
+2026-05-02 09:54:06 [DEBUG] TYPE    : product_issue
+2026-05-02 09:54:06 [DEBUG] STATUS  : replied
+2026-05-02 09:54:06 [DEBUG] CONF    : 0.95
+2026-05-02 09:54:06 [DEBUG] SNIPPETS: 2 retrieved
+2026-05-02 09:54:06 [DEBUG]   [1] In general, a merchant is not permitted to establish a minimum or maximum amount for a Visa transaction. However, except…
+2026-05-02 09:54:06 [DEBUG]   [2] Dynamic Currency Conversion (DCC) offers you a choice of paying in home currency when you use your card overseas. This s…
+2026-05-02 09:54:06 [DEBUG] ------------------------------------------------------------
+2026-05-02 09:54:06 [INFO] Ticket T029 — LLM used: True
+2026-05-02 09:54:06 [INFO] Run complete — 29 tickets in 68.71s

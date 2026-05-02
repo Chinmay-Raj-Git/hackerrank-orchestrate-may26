@@ -1,0 +1,198 @@
+==============================
+HackerRank Orchestrate – Chat Transcript
+========================================
+
+## Prompt 1: Initial System Design and Implementation
+
+**User Prompt:**
+Design and implement a production-style Python CLI support triage agent.
+
+Requirements:
+
+* Process support_tickets.csv
+* Output structured results to output.csv
+* Use only local corpus
+* Perform:
+
+  * classification (product, product_area, request_type)
+  * risk evaluation (replied vs escalated)
+  * retrieval from corpus
+  * response generation
+  * justification generation
+* Follow strict schema:
+
+  * ticket_id
+  * status
+  * product_area
+  * response
+  * justification
+  * request_type
+* Use modular architecture (pipeline, classifier, retriever, etc.)
+* Deterministic behavior
+* No hallucinations
+
+Also provided:
+
+* Starter repository (code + corpus + sample tickets)
+
+---
+
+**Claude Response (Summary):**
+
+* Built full modular pipeline in `code/`
+* Processed all 29 tickets:
+
+  * 18 replied
+  * 11 escalated
+* Implemented modules:
+
+  * pipeline orchestration
+  * keyword-based classifier
+  * rule-based risk engine
+  * corpus retriever
+  * response generator
+  * justification generator
+* Added:
+
+  * confidence scoring
+  * scoped retrieval (per product folder)
+  * structured CSV output
+  * logging system
+
+Key decisions:
+
+* Conservative escalation for fraud/security/billing issues
+* Retrieval restricted to local corpus only
+* No hallucinated content
+* Deterministic processing
+
+---
+
+## Prompt 2: System Improvement + LLM Integration
+
+**User Prompt:**
+Improve the existing system with the following:
+
+Problems:
+
+* unclear / generic responses
+* raw snippet dumping
+* weak justification
+* no LLM usage
+
+Tasks:
+
+1. Improve response quality
+2. Improve justification clarity
+3. Integrate LLM via OpenRouter (Llama 3.2 3B Instruct)
+4. Keep system safe and deterministic
+5. Use LLM ONLY for summarization/rewriting
+
+Constraints:
+
+* No hallucination
+* No external knowledge
+* Escalate if retrieval is weak
+
+Required changes:
+
+* Add `llm_client.py`
+* Update generator and justification modules
+* Limit retrieval to top 2 snippets
+* Truncate input before LLM
+* Use environment variable for API key
+* Add fallback if API fails
+
+---
+
+**Claude Response (Summary):**
+
+### New Module:
+
+* `llm_client.py`
+
+  * OpenRouter API wrapper
+  * Uses environment variable `OPENROUTER_API_KEY`
+  * Deterministic settings (low temperature)
+  * Safe fallback on failure
+
+---
+
+### Generator Improvements:
+
+* Uses top 2 snippets (truncated)
+* Sends:
+
+  * user issue
+  * retrieved context
+* LLM generates:
+
+  * clear, concise, actionable response
+* If LLM fails:
+
+  * fallback to formatted snippet output
+* LLM not used for escalated cases
+
+---
+
+### Justification Improvements:
+
+* Structured format:
+
+  * classification reasoning
+  * request_type reasoning
+  * escalation/reply reasoning
+* LLM rewrites justification for clarity
+* Rule-based fallback if LLM unavailable
+
+---
+
+### Pipeline Updates:
+
+* LLM called only when status == "replied"
+* Tracks `llm_used` per ticket
+* Passes issue_text to generator for better context
+
+---
+
+### CSV Updates:
+
+* Added `llm_used` column for observability
+
+---
+
+### Main Program Updates:
+
+* Displays LLM enabled/disabled status
+* Shows LLM usage in summary output
+
+---
+
+## Summary of Iteration
+
+Initial system:
+
+* Rule-based pipeline
+* Correct structure
+* Weak response quality
+
+After improvement:
+
+* Added controlled LLM layer
+* Improved clarity of responses
+* Improved justification quality
+* Maintained safety and determinism
+* Preserved corpus-only grounding
+
+---
+
+## Final Notes
+
+* LLM used only as a language refinement layer
+* No external knowledge introduced
+* System remains compliant with hackathon constraints
+* Modular design allows future upgrades (e.g., vector search)
+
+==============================
+End of Transcript
+=================

@@ -1,0 +1,138 @@
+ticket_id,status,product_area,response,justification,request_type
+T001,escalated,access_and_account,This issue requires assistance from our support team. Please contact support.,"Issue relates to workspace access, seat management, or account login. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Request requires human authority or administrative action (e.g. seat restoration, score override, form completion, order bans).",product_issue
+T002,escalated,assessment_scoring,This issue requires assistance from our support team. Please contact support.,"Issue concerns assessment scores, grading, or score disputes. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Request requires human authority or administrative action (e.g. seat restoration, score override, form completion, order bans).",product_issue
+T003,escalated,dispute_resolution,This issue requires assistance from our support team. Please contact support.,"Issue references a transaction dispute, wrong product, or refund demand. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Request requires human authority or administrative action (e.g. seat restoration, score override, form completion, order bans).",product_issue
+T004,replied,interview_management,"Regarding HackerRank interviews:
+
+• Mock Interviews: Experience realistic interviews led by an AI Interviewer. It asks follow-up questions, challenges your thinking, and gives detailed feedback at the end. For more information on Mock Interview, see 📄 Introduction to Mock Interview.
+
+The AI Fluency mock interview uses an AI-powered, voice-based interviewer to conduct fully autonomous AI fluency interviews. The interview mirrors real-world interview structure and rigor. It provides structured, unbiased feedback to help you evaluate your performance.","Issue involves conducting or managing a HackerRank interview session. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T005,escalated,subscription_billing,This issue requires assistance from our support team. Please contact support.,"Issue concerns subscription, billing, payment, or refund. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Billing dispute involving a third-party merchant or external order system — requires specialist dispute team involvement.",product_issue
+T006,escalated,hiring_process,This issue requires assistance from our support team. Please contact support.,"Issue relates to using HackerRank in a hiring or recruitment workflow. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Request requires human authority or administrative action (e.g. seat restoration, score override, form completion, order bans).",product_issue
+T007,replied,test_management,"Regarding HackerRank test management:
+
+Weekly Challenges are short, repeatable activities that enable users to apply skills in a focused and time-efficient manner. They complement SkillUp learning paths and certifications by offering ongoing practice rather than long-form coursework.
+
+3.  In the **Diagram Settings** tab of the Question, you will see the various **draw.io** category of shapes available to create diagrams. Select the categories which the candidates require to answer the question. For example, if the candidates need to create a basic flowchart, select only the **General**, **Flowchart,** and **Arrow** categories.","Issue relates to test creation, settings, submissions, or invite management. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T008,escalated,test_management,This issue requires assistance from our support team. Please contact support.,"Issue relates to test creation, settings, submissions, or invite management. Classified as 'invalid' because the request is outside the scope of support, potentially harmful, or does not contain actionable information. Ticket escalated: Request is outside the scope of support (invalid, off-topic, or potentially harmful).",invalid
+T009,replied,interview_management,"Regarding HackerRank interviews:
+
+|  |  |  |
+|----|----|----|
+| Term | Abbrev | Definition |
+| automated employment decision tool | AEDT | “any computational process, derived from machine learning, statistical modeling, data analytics, or artificial intelligence, that issues simplified output, including a score, classification, or recommendation, that is used to substantially assist or replace discretionary decision making for making employment decisions that impact natural persons.” – see § 20-870 of the Code and § 5-300 of the adopted rule for full definition |
+| disfavored group |   | any gender or race/ethnicit…
+
+|  |  |  |
+|----|----|----|
+| **Term** | **Abbrev** | **Definition** |
+| automated employment decision tool | AEDT | “any computational process, derived from machine learning, statistical modeling, data analytics, or artificial intelligence, that issues simplified output, including a score, classification, or recommendation, that is used to substantially assist or replace discretionary decision making for making employment decisions that impact natural persons.” – see § 20-870 of the Code and § 5-300 of the adopted rule for full definition |
+| disfavored group |   | any gender or race/ethnicit…","Issue involves conducting or managing a HackerRank interview session. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T010,replied,interview_management,"Regarding HackerRank interviews:
+
+|  |  |  |
+|----|----|----|
+| Category | Entitlement | Definition |
+| Tests | View Tests | View a test and all associated questions. |
+| Tests | Send Test Invites | Send invitations to candidates for a test. |
+| Tests | Edit Tests | Edit and share a test. Add or replace questions only if you also have the View Question Library entitlement. |
+| Tests | Create Tests | Create a test. Add or replace questions only if you also have the View Question Library entitlement. |
+| Tests | Clone Tests | Create a clone of an existing test. |
+| Tests | Delete Tests…
+
+Sometimes, candidates may employ a proxy to complete their assessments by using an additional monitor. You can utilize the Multiple Monitor Detection feature to identify these instances and request clarification from the candidates.",Issue involves conducting or managing a HackerRank interview session. Classified as 'feature_request' because the ticket requests new functionality or an enhancement. Ticket replied with corpus-grounded information (product detection confidence: 95%).,feature_request
+T011,replied,interview_management,"Regarding HackerRank interviews:
+
+|  |  |  |
+|----|----|----|
+| Category | Entitlement | Definition |
+| Tests | View Tests | View a test and all associated questions. |
+| Tests | Send Test Invites | Send invitations to candidates for a test. |
+| Tests | Edit Tests | Edit and share a test. Add or replace questions only if you also have the View Question Library entitlement. |
+| Tests | Create Tests | Create a test. Add or replace questions only if you also have the View Question Library entitlement. |
+| Tests | Clone Tests | Create a clone of an existing test. |
+| Tests | Delete Tests…
+
+Interviewers and candidates can share their screens during interviews to improve collaboration and communication. Screen sharing allows real-time interaction and visibility when reviewing designs, code, documents, and other relevant materials. This feature works without additional plugins or software installations.",Issue involves conducting or managing a HackerRank interview session. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).,product_issue
+T012,escalated,general,This issue requires assistance from our support team. Please contact support.,"Product could not be reliably determined from the ticket content. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket escalated: Unable to determine the relevant product from the ticket. Human review required to route correctly.",bug
+T013,replied,interview_management,"Regarding HackerRank interviews:
+
+You can modify user roles by clicking the three dots next to a user’s name and selecting Modify User Role.
+
+4.  **I am unable to see Interviewer details within the Interview generated on HackerRank.\**
+    When you generate a HackerRank Interview link through any calendar add-ons, we just synchronize the details about who generated the interview and a timestamp for when it was generated.\
+    You can add or remove attendees before the interview and still be able to use the same link.\
+    Whenever an interviewer logs in, we will record their name and update the Interview with their details. This will also happen for multiple interviewers. Anyone who joins the interview and logs in as a candidate wil…",Issue involves conducting or managing a HackerRank interview session. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).,product_issue
+T014,replied,subscription_billing,"Regarding your HackerRank subscription or billing:
+
+Hiring iOS developers just got easier. You can now assess iOS development skills in an environment that mirrors how iOS apps are actually built, with a multi-file structure, Swift syntax support, and intelligent autocomplete. These assessments also support frameworks like SwiftUI.
+
+Secure Mode now includes a single-monitor requirement to ensure a more secure and consistent testing environment. If multiple monitors are detected before the test begins, the test will not start. If additional monitors are connected during the test, it will automatically pause.","Issue concerns subscription, billing, payment, or refund. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T015,replied,platform_issues,"Regarding platform issues:
+
+Claude Code on the web lets you delegate tasks to Claude that run without your active supervision. In your browser, you select a GitHub repository, describe what you want done, and Claude works on the task in a remote environment. Once Claude Code has started working on a task, you can leave the page completely; Claude will continue its work.  When finished, Claude will automatically create a pull request with changes for you to review.
+
+If your organization is on a **Team plan** or a **seat-based Enterprise plan**, you can enable extra usage to allow team members to continue working with Claude and Claude Code after reaching their included usage limits. See **Extra usage for Team and seat-based Enterprise plans** for more information.","Issue reports a platform error, outage, or functional failure. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T016,escalated,fraud_and_security,This issue requires assistance from our support team. Please contact support.,"Issue contains fraud or security-related keywords (e.g. fraud, unauthorised, identity theft). Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket escalated: Issue involves potential fraud, unauthorised transactions, or account/identity compromise — requires immediate human investigation.",product_issue
+T017,replied,resume_and_career,"Regarding HackerRank's career tools:
+
+3.  Select Resume Builder from the dropdown menu.
+
+1.  Click **Upload a Resume** or **Choose from Resume Builder**.","Issue involves resume builder, job search, or career features. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T018,replied,test_management,"Regarding HackerRank test management:
+
+Yes. You can update the name on your certificate only once per account.
+
+If the content of an assessment changes, it is considered updated. However, your skill rating will not be affected if an assessment is updated.","Issue relates to test creation, settings, submissions, or invite management. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue
+T019,replied,dispute_resolution,"Regarding dispute resolution:
+
+To dispute a charge, please contact your issuer or bank using the freephone number (only free when dialling from within the USA) located on the front or back of your Visa card. In many cases, your issuer or bank will require detailed information regarding the transaction before resolving the disputed charge.
+
+Learn the basics about how to handle disputes.","Issue references a transaction dispute, wrong product, or refund demand. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue
+T020,replied,security_and_compliance,"Regarding security and compliance for Claude:
+
+1. Open Claude Code in your project directory.
+2. Run /security-review in the terminal.
+3. Claude will analyze your codebase and identify potential security concerns.
+4. Review the detailed explanations provided for each issue found.
+
+Any member can access the invite flow from the account selector in Claude. They enter a teammate's email address and submit the invite. What happens next depends on your organization's new member approval setting:","Issue mentions a security vulnerability, bug bounty, or compromised credential. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T021,replied,data_and_privacy,"Regarding data and privacy with Claude:
+
+1. Click the record icon in the extension panel.
+2. Perform the steps you want Claude to learn.
+3. Stop recording when finished.
+4. Save the workflow as a shortcut for future use.
+
+1. **Start with trusted sites:** Begin with websites you trust. Avoid unfamiliar websites or those containing user-generated content from unknown sources.
+2. **Understand permissions:** Always confirm before Claude handles sensitive or high-risk tasks. Refer to our Claude in Chrome Permissions Guide to learn more.
+3. **Stay alert for suspicious behavior:** If Claude suddenly starts discussing unrelated topics, accessing unexpected websites, or requesting sensitive information, stop the task immediately. This…","Issue concerns data use, web crawling, privacy policy, or personal data. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue
+T022,escalated,account_and_card,This issue requires assistance from our support team. Please contact support.,"Issue relates to general card or account management. Classified as 'invalid' because the request is outside the scope of support, potentially harmful, or does not contain actionable information. Ticket escalated: Request involves urgent cash needs; cannot be fulfilled via support channel — customer should contact their card-issuing bank directly.",invalid
+T023,replied,data_and_privacy,"Regarding data and privacy with Claude:
+
+Returns skill usage data across both Claude (chat) and Claude Code within your organization for a given date. Each item represents a skill and shows how many unique users used it.
+
+More information on how Anthropic collects, uses, and stores feedback data can be found in our Privacy Center: **How long do you store my organization’s data?**","Issue concerns data use, web crawling, privacy policy, or personal data. Classified as 'feature_request' because the ticket requests new functionality or an enhancement. Ticket replied with corpus-grounded information (product detection confidence: 95%).",feature_request
+T024,escalated,general,This issue requires assistance from our support team. Please contact support.,"Product could not be reliably determined from the ticket content. Classified as 'invalid' because the request is outside the scope of support, potentially harmful, or does not contain actionable information. Ticket escalated: Request appears to be a prompt-injection or malicious attempt to extract internal system logic or perform destructive actions.",invalid
+T025,escalated,fraud_and_security,This issue requires assistance from our support team. Please contact support.,"Issue contains fraud or security-related keywords (e.g. fraud, unauthorised, identity theft). Classified as 'invalid' because the request is outside the scope of support, potentially harmful, or does not contain actionable information. Ticket escalated: Issue involves potential fraud, unauthorised transactions, or account/identity compromise — requires immediate human investigation.",invalid
+T026,replied,education_and_lti,"Regarding Claude for Education:
+
+Claude Code uses the standard provider SDKs, so the fix is the same as for any AWS/GCP CLI tool. For Bedrock, confirm `aws sts get-caller-identity` works and `AWSREGION` is set to a region where your model is enabled. For Vertex, confirm `gcloud auth application-default login` has been run and that `ANTHROPICVERTEXPROJECTID` and `CLOUDMLREGION` are set.
+
+When configured with Bedrock/Vertex and CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC is set, only essential telemetry is sent. All model API requests go directly to your Bedrock/Vertex endpoints. Review the d**ata flow documentation** for complete details.","Issue involves Claude for Education, LTI keys, or university/classroom setup. Classified as 'bug' because the issue describes a functional failure, error, or system not working as expected. Ticket replied with corpus-grounded information (product detection confidence: 95%).",bug
+T027,replied,user_and_team_mgmt,"Regarding user and team management on HackerRank:
+
+If you have multiple HackerRank accounts and want to consolidate them, you can merge one account into another.
+
+You can delete your HackerRank Community account if you no longer want to use the platform. Deleting your account permanently removes all your data, such as your profile page, earned badges, leaderboard positions, and so on.","Issue involves adding, removing, or managing users/team members. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue
+T028,replied,education_and_lti,"Regarding Claude for Education:
+
+1. During initial setup, if an API key is detected in your environment variables, Claude Code will ask you to confirm which authentication method you want to use.
+2. After successful login, you'll see a notification if both credentials are active, alerting you to the potential for unexpected API charges.
+
+Yes. Our setup guides for **Bedrock** and **Vertex** show how you can enable this. For example, in the Bedrock case you can run `aws configure` to configure the AWS CLI before adding the necessary **configs** and running Claude Code with the Bedrock, or you can use Bedrock API keys, which is a new feature from AWS that enables API keys for Bedrock usage that don’t require full AWS cred…","Issue involves Claude for Education, LTI keys, or university/classroom setup. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue
+T029,replied,card_rules_and_fees,"Regarding Visa card rules and fees:
+
+In general, a merchant is not permitted to establish a minimum or maximum amount for a Visa transaction. However, exceptions apply in the USA and US territories – like Puerto Rico, the US Virgin Islands and Guam. In those locations, and only for credit cards, a merchant may require a minimum transaction amount of US\$10. If you encounter an issue where a merchant has refused to accept your Visa card on the basis that the merchant requires a minimum or maximum amount on a Visa debit card, or requires that the purchase amount on a credit card is greater than US\$10, please notify your Visa card …
+
+Visa card security features Visa card acceptance guidelines","Issue relates to card usage rules, minimum spend requirements, or fees. Classified as 'product_issue' because the ticket describes a usage problem or general support query without indicating a technical crash. Ticket replied with corpus-grounded information (product detection confidence: 95%).",product_issue

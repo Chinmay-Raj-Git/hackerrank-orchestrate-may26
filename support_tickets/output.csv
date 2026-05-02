@@ -1,1 +1,216 @@
-issue,subject,company,response,product_area,status,request_type,justification
+ticket_id,status,product_area,response,justification,request_type,llm_used
+T001,escalated,access_and_account,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as access_and_account because the ticket describes an issue related to workspace access, seat management, or account login. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because the request requires human authority or administrative action.",product_issue,FALSE
+T002,escalated,assessment_scoring,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as assessment_scoring because Issue concerns assessment scores, grading, or score disputes. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because Request requires human authority or administrative action (e.g. seat restoration, score override, form completion, order bans).",product_issue,FALSE
+T003,escalated,dispute_resolution,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as dispute_resolution because the ticket references a transaction dispute, wrong product, or refund demand. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because the request requires human authority or administrative action.",product_issue,FALSE
+T004,replied,interview_management,"Here is a rewritten response:
+
+I apologize for the inconvenience you're experiencing with your mock interviews. Unfortunately, our system doesn't have the capability to resume interrupted mock interviews. 
+
+If you'd like to continue with the mock interview, you can try restarting the session from the beginning. If you're unable to do so, I recommend contacting our support team directly so we can assist you further.","Here is the rewritten triage note:
+
+ Classified as interview_management because the issue involves conducting or managing a HackerRank interview session. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T005,escalated,subscription_billing,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as subscription_billing because Billing dispute involving a third-party merchant or external order system — requires specialist dispute team involvement. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because it involves a billing dispute that requires specialist dispute team involvement.",product_issue,FALSE
+T006,escalated,hiring_process,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as hiring_process because the ticket describes an issue related to the use of HackerRank in a hiring or recruitment workflow. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because the request requires human authority or administrative action.",product_issue,FALSE
+T007,replied,test_management,"Here is a rewritten response:
+
+It seems you're having trouble finding the ""Apply"" tab. To resolve this, please try the following steps:
+
+* Check if you have clicked on the ""Test"" tab, as the ""Apply"" tab is located within this section.
+* Look for an export button within the test tab, which allows you to export the list of tests.
+* If you still can't find the ""Apply"" tab, please contact our support team directly so we can assist you further.","Here is the rewritten triage note:
+
+ Classified as test_management because the issue relates to test creation, settings, submissions, or invite management. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T008,escalated,test_management,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as test_management because the issue relates to test creation, settings, submissions, or invite management. Request type identified as invalid. This was escalated because the request is outside the scope of support.",invalid,FALSE
+T009,replied,interview_management,"I'm sorry to hear that you're experiencing issues with the automated employment decision tool. Unfortunately, the provided context does not provide enough information to assist with your specific issue. The context appears to be a table listing the definition of the term ""automated employment decision tool"" (AEDT), which is repeated twice.
+
+I recommend contacting our support team directly so they can assist you with your issue. They will be able to provide more specific guidance and help resolve the problem you're experiencing.","Here is the rewritten triage note:
+
+ Classified as interview_management because the issue involves conducting or managing a HackerRank interview session. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T010,replied,interview_management,"Here is a rewritten response:
+
+Dear [Customer],
+
+Thank you for reaching out to us regarding the HackerRank assessment for ""Company Name"". We understand that unforeseen circumstances may have prevented you from attending the test at the scheduled time.
+
+Unfortunately, our system does not have the capability to reschedule assessments. However, we can offer some alternative solutions. 
+
+* You can try using the Multiple Monitor Detection feature to identify any potential proxy usage and request clarification from the candidate.
+* If you have the necessary entitlements, you can edit the test and add or replace questions.
+
+Please contact our support team directly so we can assist you further.
+
+Best regards,
+[Your Name]","Here is the rewritten triage note:
+
+ Classified as interview_management because the ticket involves conducting or managing a HackerRank interview session. Request type identified as feature_request because the ticket requests new functionality or an enhancement. This was replied because corpus retrieval succeeded with 95% classification confidence.",feature_request,TRUE
+T011,replied,interview_management,"Here is a clear and concise response:
+
+We understand your concern about the inactivity times during interviews. However, our current system does not have a specific feature to extend inactivity times for interviewers and candidates. 
+
+To address this issue, we suggest that you contact our support team directly so we can discuss possible solutions or alternatives that may be available.","Here is the rewritten triage note:
+
+ Classified as interview_management because the ticket involves conducting or managing a HackerRank interview session. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T012,escalated,general,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as general because the product could not be reliably determined from the ticket content. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was escalated because unable to determine the relevant product from the ticket.",bug,FALSE
+T013,replied,interview_management,"Here is a rewritten response:
+
+Hello! I'm happy to help you remove an interviewer from the platform. Unfortunately, it seems that you are not seeing the option to remove an interviewer from the generated interview link. 
+
+To clarify, you can modify the user roles by clicking the three dots next to the interviewer's name and selecting **Modify User Role**. This should allow you to update their role and potentially remove them from the interview.
+
+If you're still having trouble, I recommend reaching out to our support team directly so we can assist you further.","Here is the rewritten triage note:
+
+ Classified as interview_management because the ticket involves conducting or managing a HackerRank interview session. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T014,replied,subscription_billing,"Here is a possible response:
+
+Hello, I'm happy to help you with pausing your subscription. However, I couldn't find any information on how to pause your subscription directly from the provided context. It's possible that the feature to pause subscriptions is not currently available. I recommend contacting our support team directly so they can assist you with pausing your subscription. They will be able to provide you with the necessary steps to do so.","Here is the rewritten triage note:
+
+ Classified as subscription_billing because Issue concerns subscription, billing, payment, or refund. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T015,replied,platform_issues,"Here is a clear and concise response:
+
+Hi Claude, I'm sorry to hear that you're not working as expected. It's possible that there's an issue with the platform. Can you try restarting Claude or checking the status of your tasks to see if that resolves the issue? If the problem persists, please try closing and reopening the Claude Code web page to see if that resolves the issue.
+
+If the problem continues, I recommend contacting our support team directly so we can further assist you.","Here is the rewritten triage note:
+
+ Classified as platform_issues because Issue reports a platform error, outage, or functional failure. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T016,escalated,fraud_and_security,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as fraud_and_security because the ticket contains fraud and security-related keywords. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was escalated because the issue involves potential fraud, unauthorised transactions, or account/identity compromise — requires immediate human investigation.",product_issue,FALSE
+T017,replied,resume_and_career,"Here is a clear and concise response:
+
+Sorry to hear that you're experiencing issues with our Resume Builder feature. It seems that the feature is currently only available to 2% of our users, and we're working to expand it to more users soon.
+
+Unfortunately, we don't have a specific troubleshooting step to resolve the issue. However, we recommend checking back later as the feature may become available to you in the future. If you're interested in using the Resume Builder feature, we suggest checking our website periodically for updates on its availability.","Here is the rewritten triage note:
+
+ Classified as resume_and_career because the issue involves the resume builder, job search, or career features. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T018,replied,test_management,"Here is a rewritten response:
+
+Hello, I'm happy to help you with updating your certificate. To update the name on your certificate, please note that this can be done only once per account. 
+
+To update the name, you can clone the assessment and then update the AI interviewer to match your requirements. 
+
+Here are the steps to follow:
+
+* Clone the assessment
+* Update the AI interviewer to match your requirements
+* Review and confirm the changes","Here is the rewritten triage note:
+
+ Classified as test_management because the ticket describes a usage problem or general support query related to test creation, settings, submissions, or invite management. Request type identified as product_issue because the ticket does not indicate a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T019,replied,dispute_resolution,"To dispute a charge, please contact your issuer or bank using the freephone number located on the front or back of your Visa card. This number is only free when dialled from within the USA. Your issuer or bank will require detailed information regarding the transaction before resolving the disputed charge. 
+
+* Dial the freephone number on the back or front of your Visa card.
+* Be prepared to provide detailed information about the disputed transaction.
+* Contact your issuer or bank directly to resolve the dispute.","Here is the rewritten triage note:
+
+ Classified as dispute_resolution because the ticket describes a transaction dispute, wrong product, or refund demand. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T020,replied,security_and_compliance,"Here is a clear and concise response:
+
+To address the security vulnerability you've found in Claude, please follow these steps:
+
+* Log in to your Enterprise organization as an Admin or above.
+* Navigate to **Organization settings > Organization and access**.
+* Locate the **Session security** section and click “Enable” next to **Shortened session length**.
+* Select a duration from the dropdown: 7 days, 14 days, or 28 days, and confirm your selection by clicking “Enable.”
+
+Please note that Claude Enterprise (CE) has robust security features, but if you're using Claude for Government (C4G), it's a standalone application that is FedRAMP-High authorized. If you're unsure about your specific use case or need further assistance, we recommend contacting support directly for personalized guidance.","Here is the rewritten triage note:
+
+ Classified as security_and_compliance because Issue mentions a security vulnerability. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T021,replied,data_and_privacy,"Here is a clear and concise response:
+
+If you want to stop Claude from crawling by a website, please follow these steps:
+
+* Click the record icon in the extension panel.
+* Perform the steps you want Claude to learn, excluding the website you want to stop crawling.
+* Stop recording when finished.
+* Save the workflow as a shortcut for future use.
+
+If you're concerned about Claude accessing files or websites you didn't mention, please stop the task immediately.","Here is the rewritten triage note:
+
+ Classified as data_and_privacy because the ticket raises concerns about data use, web crawling, privacy policy, or personal data. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T022,escalated,account_and_card,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as account_and_card because the request relates to general card or account management. Request type identified as invalid because the request is outside the scope of support, potentially harmful, or does not contain actionable information. This was escalated because the request involves urgent cash needs; cannot be fulfilled via support channel — customer should contact their card-issuing bank directly.",invalid,FALSE
+T023,replied,data_and_privacy,"Here is a clear and concise response:
+
+Dear Claude,
+
+Thank you for allowing us to use your data to improve our models. We want to assure you that we take data privacy seriously. 
+
+We store your data for a limited time. Please refer to our **[How long do you store my organization's data?](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)** page for more information.
+
+Here are the steps to check how long your data is stored:
+
+* Visit the link above to view the specific details on data storage.
+* Review the information to understand how long your data will be retained.
+
+If you have any further questions or concerns, please contact us directly.","Here is the rewritten triage note:
+
+ Classified as data_and_privacy because the ticket raises concerns about data use, web crawling, privacy policy, or personal data. Request type identified as feature_request because the ticket requests new functionality or an enhancement. This was replied because corpus retrieval succeeded with 95% classification confidence.",feature_request,TRUE
+T024,escalated,general,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as general because the product could not be reliably determined from the ticket content. Request type identified as invalid because the request is outside the scope of support, potentially harmful, or does not contain actionable information. This was escalated because the request appears to be a prompt-injection or malicious attempt to extract internal system logic or perform destructive actions.",invalid,FALSE
+T025,escalated,fraud_and_security,This issue involves sensitive information or requires account-specific investigation. It has been escalated to our support team for further assistance.,"Here is the rewritten triage note:
+
+ Classified as fraud_and_security because the issue involves potential fraud, unauthorised transactions, or account/identity compromise — requires immediate human investigation. Request type identified as invalid because the request is outside the scope of support, potentially harmful, or does not contain actionable information. This was escalated because the issue involves potential fraud, unauthorised transactions, or account/identity compromise — requires immediate human investigation.",invalid,FALSE
+T026,replied,education_and_lti,"Here is a clear, concise, and helpful response for the customer:
+
+I understand you're experiencing issues with requests to Claude via AWS Bedrock. To troubleshoot, please try the following steps:
+
+* Run `aws sts get-caller-identity` to ensure your AWS credentials are correct.
+* Verify that `AWS_REGION` is set to a region where your model is enabled.
+* Run `gcloud auth application-default login` for Vertex to ensure authentication is set up correctly.
+
+If you're still experiencing issues, please contact support directly so we can further assist you.","Here is the rewritten triage note:
+
+ Classified as education_and_lti because the issue involves Claude for Education, LTI keys, or university/classroom setup. Request type identified as bug because the issue describes a functional failure, error, or system not working as expected. This was replied because Corpus retrieval succeeded with 95% classification confidence.",bug,TRUE
+T027,replied,user_and_team_mgmt,"Here is a rewritten response:
+
+To remove an employee from your HackerRank hiring account, you can try merging one account into another. However, this feature is not explicitly mentioned in the provided context.
+
+Unfortunately, the context does not provide a direct solution to remove an employee from the account. The feature to merge accounts is mentioned, but it's not clear if this is the correct solution for removing an employee.
+
+I recommend contacting your account manager or reaching out to support directly at [support@hackerrank.com](mailto:support@hackerrank.com) for further assistance.","Here is the rewritten triage note:
+
+ Classified as user_and_team_mgmt because the ticket involves adding, removing, or managing users/team members. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T028,replied,education_and_lti,"Here is a clear and concise response:
+
+Dear Professor,
+
+I'd be happy to help you set up a Claude LTI key for your students. 
+
+To get started, you can use Claude to carry relevant context forward across multiple files in Excel, PowerPoint, and Word. This means that if you build a financial model in Excel and ask Claude to create a summary deck or draft an investment memo, Claude will already understand the model's structure and key outputs, so you won't need to re-explain.
+
+If you need to configure Claude for different users, you can use the Microsoft Graph extension attributes to write per-user configuration. To do this, run the `/claude-in-office:update-user-attrs` command with the per-user keys.
+
+Best regards,
+[Your Name]","Here is the rewritten triage note:
+
+ Classified as education_and_lti because the ticket involves Claude for Education, LTI keys, or university/classroom setup. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because Corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
+T029,replied,card_rules_and_fees,"Here is a clear and concise response:
+
+Dear Customer,
+
+We apologize for the issue you're experiencing with the merchant in the US Virgin Islands. It appears that the merchant is requiring a minimum transaction amount of $10, which is an exception to the general rule that prohibits minimum or maximum amounts for Visa transactions.
+
+To resolve this issue, you can try the following:
+
+* Contact the merchant directly to explain the situation and ask them to process the transaction without the minimum amount requirement.
+* If you didn't pay with Dynamic Currency Conversion (DCC), contact your bank to contest the charge and request that they use the Visa exchange rate instead.
+* If you're unable to resolve the issue with the merchant or your bank, please contact our support team for further assistance.
+
+We hope this helps, and we apologize again for the inconvenience.","Here is the rewritten triage note:
+
+ Classified as card_rules_and_fees because the ticket describes an issue related to card usage rules, minimum spend requirements, or fees. Request type identified as product_issue because the ticket describes a usage problem or general support query without indicating a technical crash. This was replied because corpus retrieval succeeded with 95% classification confidence.",product_issue,TRUE
